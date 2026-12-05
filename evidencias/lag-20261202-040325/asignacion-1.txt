@@ -1,0 +1,3 @@
+
+GROUP                CONSUMER-ID                                                          HOST            CLIENT-ID                       #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT                 TARGET-EPOCH    TARGET-ASSIGNMENT   
+mesatech-creadas-ep3 consumer-mesatech-creadas-ep3-7-fb41bdc2-3936-4bae-afe9-06f81a2a4c22 /172.31.31.77   consumer-mesatech-creadas-ep3-7 3               -               mesatech.solicitudes.creadas:0,1,2 -               -                   

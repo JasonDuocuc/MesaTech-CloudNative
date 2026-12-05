@@ -2,34 +2,36 @@ package cl.mesatech.solicitudes_service.dto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Size;
+import jakarta.validation.constraints.Positive;
 
 public class CrearSolicitudRequest {
 
-    @NotBlank
+    @NotBlank @Size(max=150)
     private String titulo;
 
-    @NotBlank
+    @NotBlank @Size(max=1000)
     private String descripcion;
 
-    @NotNull
+    @NotNull @Positive
     private Long categoriaId;
 
-    @NotBlank
+    @NotBlank @Size(max=100)
     private String categoriaNombre;
 
-    @NotNull
+    @NotNull @Positive
     private Long prioridadId;
 
-    @NotBlank
+    @NotBlank @Size(max=100)
     private String prioridadNombre;
 
-    @NotBlank
+    @NotBlank @Size(max=100)
     private String solicitanteId;
 
-    @NotBlank
+    @NotBlank @Size(max=150)
     private String solicitanteNombre;
 
-    @NotBlank
+    @NotBlank @Size(max=200)
     private String solicitanteEmail;
 
     public CrearSolicitudRequest() {

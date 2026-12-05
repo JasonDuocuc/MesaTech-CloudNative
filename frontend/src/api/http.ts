@@ -1,9 +1,6 @@
 import { InteractionRequiredAuthError } from "@azure/msal-browser";
 import { msalInstance } from "../auth/msalInstance";
 import { apiTokenRequest } from "../auth/authConfig";
-
-// En desarrollo queda vacío y el proxy de Vite reenvía /v1 y /v2 al BFF (localhost:8080).
-// En producción apunta a la URL de AWS API Gateway.
 const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? "";
 
 export class ApiError extends Error {

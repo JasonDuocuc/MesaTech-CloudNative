@@ -1,0 +1,100 @@
+﻿=== VERIFICACION E2E EN RDS (2026-12-02T01:54:34.9132707-03:00) ===
+
+--- CATALOGO_DB ---
+id	nombre
+1	Redes EP3
+id	nombre
+1	Urgente
+2	MEDIA
+3	Baja Prioridad
+4	CRITICA
+5	Estandar
+id	estado	fecha_creacion	payload	tipo_evento
+8ab37224-4b73-4cb6-b2bb-a3c0bbc22f5e	PUBLICADO	2026-12-02 04:42:17.866230	{"eventId":"8ab37224-4b73-4cb6-b2bb-a3c0bbc22f5e","tipoEvento":"CATEGORIA_CREADA","fechaEvento":"2026-12-02T04:42:17.861574962Z","categoriaId":1,"nombre":"Redes EP3"}	CATEGORIA_CREADA
+secuencia	event_id	topico	clave	publicado	creado
+1	bbb49b65-5a15-4709-96d3-f73d1b931a6b	mesatech.catalogo.prioridades	1		2026-12-02 04:48:57.382433
+2	781faae8-8f8e-4ba1-aca5-c5a2f54fcbf1	mesatech.catalogo.prioridades	1		2026-12-02 04:49:26.340211
+3	b5c8c596-5f6d-4039-8bfe-febb402506a8	mesatech.catalogo.prioridades	2		2026-12-02 04:50:51.443022
+4	ef10d748-1979-4509-bb59-92d1bc1dfc23	mesatech.catalogo.prioridades	3		2026-12-02 04:52:12.994220
+5	e46c175c-22ab-4d35-9d52-6513f4113dea	mesatech.catalogo.prioridades	4		2026-12-02 04:52:14.598519
+6	1047ad2a-f9d1-4705-8c62-7cd8e335a6d5	mesatech.catalogo.prioridades	5		2026-12-02 04:52:16.356345
+event_id	entidad_id	topico	grupo	particion	kafka_offset	clave	decision	valor_anterior	valor_nuevo	fecha_evento	fecha_procesado
+bbb49b65-5a15-4709-96d3-f73d1b931a6b	1	mesatech.catalogo.prioridades	mesatech-prioridades-ep3	0	0	1	CORRECCION_FORMATO	Alta	ALTA	2026-12-02 04:48:57.379527	2026-12-02 04:48:57.884152
+781faae8-8f8e-4ba1-aca5-c5a2f54fcbf1	1	mesatech.catalogo.prioridades	mesatech-prioridades-ep3	0	1	1	REQUIERE_REVISION	ALTA	Urgente	2026-12-02 04:49:26.339890	2026-12-02 04:49:26.914887
+b5c8c596-5f6d-4039-8bfe-febb402506a8	2	mesatech.catalogo.prioridades	mesatech-prioridades-ep3	2	3	2	CORRECCION_FORMATO	Media	MEDIA	2026-12-02 04:50:51.442626	2026-12-02 04:50:52.173775
+ef10d748-1979-4509-bb59-92d1bc1dfc23	3	mesatech.catalogo.prioridades	mesatech-prioridades-ep3	2	4	3	REQUIERE_REVISION	Baja	Baja Prioridad	2026-12-02 04:52:12.993893	2026-12-02 04:52:13.368234
+e46c175c-22ab-4d35-9d52-6513f4113dea	4	mesatech.catalogo.prioridades	mesatech-prioridades-ep3	1	2	4	CORRECCION_FORMATO	Critica	CRITICA	2026-12-02 04:52:14.598122	2026-12-02 04:52:15.397786
+1047ad2a-f9d1-4705-8c62-7cd8e335a6d5	5	mesatech.catalogo.prioridades	mesatech-prioridades-ep3	0	2	5	REQUIERE_REVISION	Normal	Estandar	2026-12-02 04:52:16.356028	2026-12-02 04:52:16.412909
+topico	particion	filas_dominio
+mesatech.catalogo.prioridades	0	3
+mesatech.catalogo.prioridades	1	1
+mesatech.catalogo.prioridades	2	2
+
+
+--- SOLICITUDES_DB ---
+categoria_id	event_id	nombre
+1	8ab37224-4b73-4cb6-b2bb-a3c0bbc22f5e	Redes EP3
+id	titulo	categoria_id	categoria_nombre	prioridad_id	prioridad_nombre	estado	operador_nombre
+1	EP3 Incidente Red Critica	1	Redes EP3	1	Alta	CERRADA	Operador MesaTech
+2	EP3 Falla VPN Corporativa	1	Redes EP3	1	Alta	RESUELTA	Operador MesaTech
+3	EP3 Consulta Correo Electronico	1	Redes EP3	2	Media	EN_PROCESO	Operador MesaTech
+4	EP3 Soporte Impresora Piso 2	1	Redes EP3	3	Baja	EN_PROCESO	Operador MesaTech
+5	EP3 Solicitud Acceso Portal	1	Redes EP3	2	Media	EN_PROCESO	Operador MesaTech
+6	EP3 Revision Monitor Oficina	1	Redes EP3	5	Normal	CREADA	NULL
+id	solicitud_id	operador_nombre	detalle	fecha_creacion
+1	1	Operador MesaTech	Diagnostico inicial EP3 completado	2026-12-02 04:46:47.429952
+secuencia	event_id	topico	clave	publicado	creado
+1	f9182e1a-6d50-4ada-a4c6-885b98b33435	mesatech.solicitudes.creadas	1		2026-12-02 04:44:21.623036
+2	3f3183c0-8206-404e-96ac-9615b07e8720	mesatech.solicitudes.creadas	2		2026-12-02 04:44:24.488210
+3	2ff88cbe-973e-4255-8424-79d8bac46e88	mesatech.solicitudes.creadas	3		2026-12-02 04:44:27.004299
+4	4b8b047e-c50a-4a98-97b4-1e12d406b120	mesatech.solicitudes.creadas	4		2026-12-02 04:44:40.865055
+5	be84497f-711b-47e1-93eb-10407aaa2996	mesatech.solicitudes.creadas	5		2026-12-02 04:44:44.158224
+6	8343ea50-7c9f-4e01-abac-148eaabab905	mesatech.solicitudes.creadas	6		2026-12-02 04:44:47.298317
+7	3da019d8-9bff-49b2-a65a-ab8cf7b8d09a	mesatech.solicitudes.estados	1		2026-12-02 04:45:29.977087
+8	a92fa38f-6d0d-4697-b3ab-554310171a39	mesatech.solicitudes.estados	2		2026-12-02 04:45:40.427953
+9	1407f462-29fc-4f86-b51b-f9efe88452b2	mesatech.solicitudes.estados	3		2026-12-02 04:45:51.381086
+10	8e1f2155-037f-4767-ab65-d08c06035c7b	mesatech.solicitudes.estados	4		2026-12-02 04:46:16.713008
+11	76120c79-7b85-434c-ac35-80421b3cf4c2	mesatech.solicitudes.estados	5		2026-12-02 04:46:17.545293
+12	d8897746-6b6d-4164-8e6a-2a1e7dc144ad	mesatech.solicitudes.estados	1		2026-12-02 04:46:28.487407
+13	c1c1e67c-1e78-4bd9-b005-293327e0749b	mesatech.solicitudes.estados	1		2026-12-02 04:46:50.474546
+14	d0c80567-ec37-4453-8552-6d23daa0d971	mesatech.solicitudes.estados	1		2026-12-02 04:47:08.913277
+15	24026088-e6a4-4e10-9209-67332068f2d2	mesatech.solicitudes.estados	2		2026-12-02 04:47:11.908859
+16	45b19ba8-a96e-4418-9060-eedd67a6b33e	mesatech.solicitudes.estados	3		2026-12-02 04:47:14.134023
+17	d4f439bf-6def-4973-a6d3-274f8f6c83f0	mesatech.solicitudes.estados	4		2026-12-02 04:47:16.217880
+18	4c4d5a69-5e8f-4e49-9a12-1f92360b7535	mesatech.solicitudes.estados	5		2026-12-02 04:47:19.295673
+19	7458a9be-5daf-47f7-b153-9f62d4772a7a	mesatech.solicitudes.estados	2		2026-12-02 04:47:40.899060
+event_id	entidad_id	topico	grupo	particion	kafka_offset	clave	decision	valor_anterior	valor_nuevo	fecha_evento	fecha_procesado
+f9182e1a-6d50-4ada-a4c6-885b98b33435	1	mesatech.solicitudes.creadas	mesatech-creadas-ep3	0	124	1	ATENCION_PREFERENTE	NULL	Alta	2026-12-02 04:44:21.612222	2026-12-02 04:44:22.083358
+3f3183c0-8206-404e-96ac-9615b07e8720	2	mesatech.solicitudes.creadas	mesatech-creadas-ep3	2	124	2	ATENCION_PREFERENTE	NULL	Alta	2026-12-02 04:44:24.487721	2026-12-02 04:44:25.045972
+2ff88cbe-973e-4255-8424-79d8bac46e88	3	mesatech.solicitudes.creadas	mesatech-creadas-ep3	2	125	3	ATENCION_NORMAL	NULL	Media	2026-12-02 04:44:27.003950	2026-12-02 04:44:27.064703
+4b8b047e-c50a-4a98-97b4-1e12d406b120	4	mesatech.solicitudes.creadas	mesatech-creadas-ep3	1	126	4	ATENCION_NORMAL	NULL	Baja	2026-12-02 04:44:40.864845	2026-12-02 04:44:41.124777
+be84497f-711b-47e1-93eb-10407aaa2996	5	mesatech.solicitudes.creadas	mesatech-creadas-ep3	0	125	5	ATENCION_NORMAL	NULL	Media	2026-12-02 04:44:44.157958	2026-12-02 04:44:45.141288
+8343ea50-7c9f-4e01-abac-148eaabab905	6	mesatech.solicitudes.creadas	mesatech-creadas-ep3	1	127	6	ATENCION_NORMAL	NULL	Normal	2026-12-02 04:44:47.298026	2026-12-02 04:44:48.172035
+3da019d8-9bff-49b2-a65a-ab8cf7b8d09a	1	mesatech.solicitudes.estados	mesatech-estados-ep3	0	0	1	CONTINUA_SEGUIMIENTO	CREADA	ASIGNADA	2026-12-02 04:45:29.974121	2026-12-02 04:45:30.333528
+d8897746-6b6d-4164-8e6a-2a1e7dc144ad	1	mesatech.solicitudes.estados	mesatech-estados-ep3	0	2	1	CONTINUA_SEGUIMIENTO	ASIGNADA	EN_PROCESO	2026-12-02 04:46:28.487230	2026-12-02 04:46:28.529558
+c1c1e67c-1e78-4bd9-b005-293327e0749b	1	mesatech.solicitudes.estados	mesatech-estados-ep3	0	3	1	SALE_DE_ATENCION	EN_PROCESO	RESUELTA	2026-12-02 04:46:50.474187	2026-12-02 04:46:50.590086
+d0c80567-ec37-4453-8552-6d23daa0d971	1	mesatech.solicitudes.estados	mesatech-estados-ep3	0	4	1	SALE_DE_ATENCION	RESUELTA	CERRADA	2026-12-02 04:47:08.913026	2026-12-02 04:47:09.698556
+a92fa38f-6d0d-4697-b3ab-554310171a39	2	mesatech.solicitudes.estados	mesatech-estados-ep3	2	3	2	CONTINUA_SEGUIMIENTO	CREADA	ASIGNADA	2026-12-02 04:45:40.427749	2026-12-02 04:45:41.360713
+24026088-e6a4-4e10-9209-67332068f2d2	2	mesatech.solicitudes.estados	mesatech-estados-ep3	2	5	2	CONTINUA_SEGUIMIENTO	ASIGNADA	EN_PROCESO	2026-12-02 04:47:11.908648	2026-12-02 04:47:12.719709
+7458a9be-5daf-47f7-b153-9f62d4772a7a	2	mesatech.solicitudes.estados	mesatech-estados-ep3	2	7	2	SALE_DE_ATENCION	EN_PROCESO	RESUELTA	2026-12-02 04:47:40.898794	2026-12-02 04:47:41.845441
+1407f462-29fc-4f86-b51b-f9efe88452b2	3	mesatech.solicitudes.estados	mesatech-estados-ep3	2	4	3	CONTINUA_SEGUIMIENTO	CREADA	ASIGNADA	2026-12-02 04:45:51.380905	2026-12-02 04:45:52.396132
+45b19ba8-a96e-4418-9060-eedd67a6b33e	3	mesatech.solicitudes.estados	mesatech-estados-ep3	2	6	3	CONTINUA_SEGUIMIENTO	ASIGNADA	EN_PROCESO	2026-12-02 04:47:14.133322	2026-12-02 04:47:14.741032
+8e1f2155-037f-4767-ab65-d08c06035c7b	4	mesatech.solicitudes.estados	mesatech-estados-ep3	1	2	4	CONTINUA_SEGUIMIENTO	CREADA	ASIGNADA	2026-12-02 04:46:16.712733	2026-12-02 04:46:17.476055
+d4f439bf-6def-4973-a6d3-274f8f6c83f0	4	mesatech.solicitudes.estados	mesatech-estados-ep3	1	3	4	CONTINUA_SEGUIMIENTO	ASIGNADA	EN_PROCESO	2026-12-02 04:47:16.217582	2026-12-02 04:47:16.765881
+76120c79-7b85-434c-ac35-80421b3cf4c2	5	mesatech.solicitudes.estados	mesatech-estados-ep3	0	1	5	CONTINUA_SEGUIMIENTO	CREADA	ASIGNADA	2026-12-02 04:46:17.545110	2026-12-02 04:46:18.493305
+4c4d5a69-5e8f-4e49-9a12-1f92360b7535	5	mesatech.solicitudes.estados	mesatech-estados-ep3	0	5	5	CONTINUA_SEGUIMIENTO	ASIGNADA	EN_PROCESO	2026-12-02 04:47:19.295327	2026-12-02 04:47:19.783857
+topico	particion	filas_dominio
+mesatech.solicitudes.creadas	0	2
+mesatech.solicitudes.creadas	1	2
+mesatech.solicitudes.creadas	2	2
+mesatech.solicitudes.estados	0	6
+mesatech.solicitudes.estados	1	2
+mesatech.solicitudes.estados	2	5
+topico	particion	filas_totales
+mesatech.solicitudes.creadas	0	126
+mesatech.solicitudes.creadas	1	127
+mesatech.solicitudes.creadas	2	126
+mesatech.solicitudes.estados	0	6
+mesatech.solicitudes.estados	1	3
+mesatech.solicitudes.estados	2	8
+

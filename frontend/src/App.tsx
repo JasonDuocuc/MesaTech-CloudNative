@@ -6,6 +6,7 @@ import TokenClaims from "./components/TokenClaims";
 import ClientePage from "./pages/ClientePage";
 import OperadorPage from "./pages/OperadorPage";
 import AdminPage from "./pages/AdminPage";
+import SeguimientoKafka from "./components/SeguimientoKafka";
 
 function App() {
     const { instance } = useMsal();
@@ -56,6 +57,8 @@ function App() {
             <Navbar />
             <main className="contenedor">
                 {pagina}
+                {(roles.includes("ADMINISTRADOR") || roles.includes("OPERADOR")) && <SeguimientoKafka recurso="solicitudes" />}
+                {roles.includes("ADMINISTRADOR") && <SeguimientoKafka recurso="prioridades" />}
                 <TokenClaims />
             </main>
         </div>

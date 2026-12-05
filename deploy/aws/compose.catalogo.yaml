@@ -1,0 +1,13 @@
+services:
+  catalogo:
+    build: ../../backend/catalogo-service
+    container_name: mesatech-catalogo
+    network_mode: host
+    env_file: catalogo.env
+    restart: unless-stopped
+  bff:
+    build: ../../backend/bff
+    container_name: mesatech-bff
+    network_mode: host
+    env_file: bff.env
+    restart: unless-stopped

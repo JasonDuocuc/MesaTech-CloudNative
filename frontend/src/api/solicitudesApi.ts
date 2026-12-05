@@ -9,8 +9,6 @@ import type {
 
 const BASE = "/v1/solicitudes";
 
-// La identidad (solicitante u operador) la toma el BFF desde el JWT: no se envía en el body.
-
 export function crearSolicitud(datos: CrearSolicitudRequest): Promise<Solicitud> {
     return http<Solicitud>(BASE, { method: "POST", body: JSON.stringify(datos) });
 }
@@ -18,9 +16,6 @@ export function crearSolicitud(datos: CrearSolicitudRequest): Promise<Solicitud>
 export function listarTodas(): Promise<Solicitud[]> {
     return http<Solicitud[]>(BASE);
 }
-
-// Usa la versión 2 del contrato público (GET /v2/solicitudes/mias).
-// La v1 sigue disponible en GET /v1/solicitudes/mias y devuelve la lista directa.
 export async function listarMias(): Promise<Solicitud[]> {
     const respuesta = await http<MisSolicitudesV2>("/v2/solicitudes/mias");
     return respuesta.solicitudes;

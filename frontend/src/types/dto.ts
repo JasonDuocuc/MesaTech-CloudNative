@@ -1,4 +1,3 @@
-// Tipos que reflejan los DTO Java de solicitudes-service y catalogo-service.
 
 export type Rol = "CLIENTE" | "OPERADOR" | "ADMINISTRADOR";
 
@@ -71,8 +70,6 @@ export interface Atencion {
     detalle: string;
     fechaCreacion: string;
 }
-
-// Respuesta de GET /v2/solicitudes/mias
 export interface MisSolicitudesV2 {
     version: string;
     total: number;

@@ -1,0 +1,19 @@
+﻿=== CP03 VERIFICACION DIRECTA API GATEWAY (2026-12-02T01:54:05.8155979-03:00) ===
+
+--- Sin token GET /v1/solicitudes/mias ---
+HTTP/1.1 401 Unauthorized
+Date: Wed, 02 Dec 2026 04:54:08 GMT
+Content-Length: 0
+Connection: keep-alive
+server: nginx/1.24.0 (Ubuntu)
+www-authenticate: Bearer resource_metadata="http://184.193.105.51.nip.io/.well-known/oauth-protected-resource"
+x-content-type-options: nosniff
+x-xss-protection: 0
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+x-frame-options: DENY
+apigw-requestid: HvahlgExoAMEchw=
+
+
+ROPC_ERR: Error en el servidor remoto: (401) No autorizado.

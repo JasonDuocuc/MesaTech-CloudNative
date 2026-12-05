@@ -50,7 +50,7 @@ h3 { font-size: 1.15rem; margin-top: 32px; }
 
 p { margin: 0 0 12px; }
 
-/* ---------- Estructura ---------- */
+
 .barra {
   display: flex;
   justify-content: space-between;
@@ -92,7 +92,7 @@ p { margin: 0 0 12px; }
   margin-bottom: 24px;
 }
 
-/* ---------- Botones ---------- */
+
 button {
   font-family: var(--fuente-texto);
   font-size: 0.95rem;
@@ -136,7 +136,7 @@ button:hover {
   border-color: #fff;
 }
 
-/* ---------- Formularios ---------- */
+
 input,
 textarea,
 select {
@@ -153,7 +153,7 @@ textarea {
   resize: vertical;
 }
 
-/* ---------- Foco visible (teclado) ---------- */
+
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible,
@@ -162,7 +162,7 @@ select:focus-visible {
   outline-offset: 2px;
 }
 
-/* ---------- Tablas ---------- */
+
 .tabla-scroll {
   overflow-x: auto;
 }
@@ -192,7 +192,7 @@ select:focus-visible {
   gap: 8px;
 }
 
-/* ---------- Etiquetas de estado y prioridad ---------- */
+
 .badge {
   display: inline-flex;
   align-items: center;
@@ -237,7 +237,7 @@ select:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
-/* ---------- Pantalla de login ---------- */
+
 .login {
   min-height: 100vh;
   display: grid;
@@ -284,7 +284,7 @@ select:focus-visible {
     padding: 32px 24px;
   }
 }
-/* ---------- Formularios y mensajes ---------- */
+
 .formulario {
   display: grid;
   gap: 14px;
@@ -334,7 +334,7 @@ select:focus-visible {
   color: var(--texto-suave);
   font-size: 0.9rem;
 }
-/* ---------- Administrador ---------- */
+
 .fila-agregar {
   display: flex;
   flex-wrap: wrap;
@@ -345,7 +345,7 @@ select:focus-visible {
   flex: 1;
   min-width: 180px;
 }
-/* ---------- Claims del token ---------- */
+
 .claims td:first-child {
   width: 200px;
   font-weight: 600;

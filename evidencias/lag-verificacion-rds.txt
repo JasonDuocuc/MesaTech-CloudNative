@@ -1,0 +1,31 @@
+﻿=== VERIFICACION RDS POST EXPERIMENTO LAG ===
+
+--- RDS SOLICITUDES ---
+topico	particion	decision	total
+mesatech.solicitudes.creadas	0	ATENCION_NORMAL	60
+mesatech.solicitudes.creadas	0	ATENCION_PREFERENTE	64
+mesatech.solicitudes.creadas	1	ATENCION_NORMAL	64
+mesatech.solicitudes.creadas	1	ATENCION_PREFERENTE	61
+mesatech.solicitudes.creadas	2	ATENCION_NORMAL	60
+mesatech.solicitudes.creadas	2	ATENCION_PREFERENTE	64
+mesatech.solicitudes.estados	1	SALE_DE_ATENCION	1
+mesatech.solicitudes.estados	2	SALE_DE_ATENCION	3
+total_resultados
+377
+event_id	entidad_id	topico	particion	kafka_offset	clave	decision	valor_anterior	valor_nuevo	fecha_procesado
+9c5cca6b-b510-4937-b458-dfaac08927aa	910000	mesatech.solicitudes.estados	2	2	910000	SALE_DE_ATENCION	EN_PROCESO	RESUELTA	2026-12-02 04:04:30.585136
+ad818308-d872-4a70-a8f2-139bce36a764	910000	mesatech.solicitudes.estados	2	1	910000	SALE_DE_ATENCION	EN_PROCESO	RESUELTA	2026-12-02 04:03:46.146517
+5b27caa5-920c-403e-8017-b91b71a2d454	910000	mesatech.solicitudes.estados	2	0	910000	SALE_DE_ATENCION	EN_PROCESO	RESUELTA	2026-12-02 03:26:03.684671
+2c920b66-c3fa-451f-b186-f0c03966330c	900001	mesatech.solicitudes.estados	1	1	900001	SALE_DE_ATENCION	EN_PROCESO	RESUELTA	2026-12-02 03:24:25.305189
+
+
+--- RDS CATALOGO ---
+topico	particion	decision	total
+mesatech.catalogo.prioridades	1	REQUIERE_REVISION	1
+mesatech.catalogo.prioridades	2	REQUIERE_REVISION	3
+event_id	entidad_id	topico	particion	kafka_offset	clave	decision	valor_anterior	valor_nuevo	fecha_procesado
+72c26a95-93b0-4c47-95f7-042e054a6597	910000	mesatech.catalogo.prioridades	2	2	910000	REQUIERE_REVISION	Alta	Urgente	2026-12-02 04:04:33.891186
+c42b0a72-8153-4722-a689-9e7913a20cfc	910000	mesatech.catalogo.prioridades	2	1	910000	REQUIERE_REVISION	Alta	Urgente	2026-12-02 04:03:49.667105
+af3031b9-e333-48b2-af24-3ca600e311b0	910000	mesatech.catalogo.prioridades	2	0	910000	REQUIERE_REVISION	Alta	Urgente	2026-12-02 03:26:06.884663
+43904784-a3be-45f7-a291-ee140e1f2474	900001	mesatech.catalogo.prioridades	1	1	900001	REQUIERE_REVISION	Alta	Urgente	2026-12-02 03:24:28.487711
+

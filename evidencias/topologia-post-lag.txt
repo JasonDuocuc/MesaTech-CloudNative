@@ -1,0 +1,31 @@
+﻿WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Topic: mesatech.solicitudes.creadas	TopicId: iIBPrPkxTCqflti8rOemMw	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: mesatech.solicitudes.creadas	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.creadas	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.creadas	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Topic: mesatech.solicitudes.estados	TopicId: lGYB54ZITxeAoM-v6hsRRw	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: mesatech.solicitudes.estados	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.estados	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.estados	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+WARNING: Due to limitations in metric names, topics with a period ('.') or underscore ('_') could collide. To avoid issues it is best to use either, but not both.
+Topic: mesatech.catalogo.prioridades	TopicId: 9SyoCwZFQtOwBIQdP1bXWA	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: mesatech.catalogo.prioridades	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.catalogo.prioridades	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.catalogo.prioridades	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+
+GROUP                CONSUMER-ID                                                          HOST            CLIENT-ID                       #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT             TARGET-EPOCH    TARGET-ASSIGNMENT   
+mesatech-creadas-ep3 consumer-mesatech-creadas-ep3-2-213b707a-9403-445e-8a4d-9df5a42ab6ec /172.31.31.77   consumer-mesatech-creadas-ep3-2 1               -               mesatech.solicitudes.creadas:1 -               -                   
+mesatech-creadas-ep3 consumer-mesatech-creadas-ep3-1-0aefba48-009a-444c-9eba-f91376ccb240 /172.31.31.77   consumer-mesatech-creadas-ep3-1 1               -               mesatech.solicitudes.creadas:0 -               -                   
+mesatech-creadas-ep3 consumer-mesatech-creadas-ep3-3-bcebc5e7-a4f6-4fb6-9c64-77c8c19364b1 /172.31.31.77   consumer-mesatech-creadas-ep3-3 1               -               mesatech.solicitudes.creadas:2 -               -                   
+
+GROUP                CONSUMER-ID                                                          HOST            CLIENT-ID                       #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT             TARGET-EPOCH    TARGET-ASSIGNMENT   
+mesatech-estados-ep3 consumer-mesatech-estados-ep3-4-163cc173-c4a8-4767-be20-c47a63796154 /172.31.31.77   consumer-mesatech-estados-ep3-4 1               -               mesatech.solicitudes.estados:0 -               -                   
+mesatech-estados-ep3 consumer-mesatech-estados-ep3-5-0bc6a115-8af4-4170-a738-43eaf5daae93 /172.31.31.77   consumer-mesatech-estados-ep3-5 1               -               mesatech.solicitudes.estados:1 -               -                   
+mesatech-estados-ep3 consumer-mesatech-estados-ep3-6-8aef8dfa-a4e9-4e4a-bb8e-20b221f10982 /172.31.31.77   consumer-mesatech-estados-ep3-6 1               -               mesatech.solicitudes.estados:2 -               -                   
+
+GROUP                    CONSUMER-ID                                                              HOST            CLIENT-ID                           #PARTITIONS     CURRENT-EPOCH   CURRENT-ASSIGNMENT              TARGET-EPOCH    TARGET-ASSIGNMENT   
+mesatech-prioridades-ep3 consumer-mesatech-prioridades-ep3-2-0c61f576-508e-46eb-a605-e91d44eccf0c /172.31.19.201  consumer-mesatech-prioridades-ep3-2 1               -               mesatech.catalogo.prioridades:1 -               -                   
+mesatech-prioridades-ep3 consumer-mesatech-prioridades-ep3-1-ed0eb8e0-8c34-4a3f-92d1-66b0faf36c55 /172.31.19.201  consumer-mesatech-prioridades-ep3-1 1               -               mesatech.catalogo.prioridades:0 -               -                   
+mesatech-prioridades-ep3 consumer-mesatech-prioridades-ep3-3-77bab9de-3d50-422a-a835-c75f274afd1c /172.31.19.201  consumer-mesatech-prioridades-ep3-3 1               -               mesatech.catalogo.prioridades:2 -               -                   
+

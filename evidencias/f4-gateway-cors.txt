@@ -1,0 +1,32 @@
+﻿=== F4 VERIFICACION API GATEWAY Y CORS (2026-12-02T01:18:13.2250530-03:00) ===
+
+--- GET /v1/catalogo sin token ---
+HTTP/1.1 401 Unauthorized
+Date: Wed, 02 Dec 2026 04:18:14 GMT
+Content-Length: 0
+Connection: keep-alive
+server: nginx/1.24.0 (Ubuntu)
+www-authenticate: Bearer resource_metadata="http://184.193.105.51.nip.io/.well-known/oauth-protected-resource"
+x-content-type-options: nosniff
+x-xss-protection: 0
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+x-frame-options: DENY
+apigw-requestid: HvVRBjXIIAMEP-A=
+
+
+
+--- OPTIONS /v1/catalogo CORS ---
+HTTP/1.1 204 No Content
+Date: Wed, 02 Dec 2026 04:18:14 GMT
+Content-Type: text/plain; charset=utf-8
+Connection: keep-alive
+server: nginx/1.24.0 (Ubuntu)
+access-control-allow-origin: https://184.193.105.51.nip.io
+access-control-allow-methods: DELETE,GET,OPTIONS,PATCH,POST,PUT
+access-control-allow-headers: authorization,content-type
+access-control-max-age: 0
+apigw-requestid: HvVRIh3jIAMEZYg=
+
+

@@ -1,0 +1,7 @@
+services:
+  solicitudes:
+    build: ../../backend/solicitudes-service
+    container_name: mesatech-solicitudes
+    network_mode: host
+    env_file: solicitudes.env
+    restart: unless-stopped

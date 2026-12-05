@@ -1,0 +1,88 @@
+﻿=== F2 PREFLIGHT AWS (2026-12-02T00:07:51.5581307-03:00) ===
+
+--- EC2 catalogo (184.193.105.51) ---
+ip-172-31-19-201
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       498Mi       3.1Gi       2.8Mi       431Mi       3.3Gi
+/dev/root        19G  2.7G   16G  15% /
+Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2
+Docker Compose version 2.40.3+ds1-0ubuntu1~24.04.1
+docker: unknown command: docker buildx
+
+Run 'docker --help' for more information
+nginx version: nginx/1.24.0 (Ubuntu)
+
+--- EC2 solicitudes (34.198.190.254) ---
+ip-172-31-31-77
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       477Mi       1.0Gi       2.8Mi       561Mi       1.4Gi
+/dev/root        19G  2.7G   16G  15% /
+Docker version 29.1.3, build 29.1.3-0ubuntu3~24.04.2
+Docker Compose version 2.40.3+ds1-0ubuntu1~24.04.1
+docker: unknown command: docker buildx
+
+Run 'docker --help' for more information
+
+--- EC2 rabbitmq (184.193.102.173) ---
+ip-172-31-24-189
+mesatech-rabbitmqtUp 16 minutestrabbitmq:4.1.8-management
+Listing exchanges for vhost mesatech ...
+name	type	durable
+amq.headers	headers	true
+	direct	true
+amq.match	headers	true
+amq.direct	direct	true
+amq.fanout	fanout	true
+mesatech.catalogo.exchange	direct	true
+amq.topic	topic	true
+amq.rabbitmq.trace	topic	true
+Timeout: 60.0 seconds ...
+Listing queues for vhost mesatech ...
+name	durable	messages
+mesatech.solicitudes.categorias	true	0
+Listing bindings for vhost mesatech...
+source_name	source_kind	destination_name	destination_kind	routing_key	arguments
+	exchange	mesatech.solicitudes.categorias	queue	mesatech.solicitudes.categorias	[]
+mesatech.catalogo.exchange	exchange	mesatech.solicitudes.categorias	queue	categoria.creada	[]
+
+--- EC2 kafka (52.72.177.181) ---
+ip-172-31-19-98
+mesatech-kafkatUp 16 minutestapache/kafka:4.1.1
+Topic: mesatech.solicitudes.creadas	TopicId: iIBPrPkxTCqflti8rOemMw	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: mesatech.solicitudes.creadas	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.creadas	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.creadas	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: mesatech.solicitudes.estados	TopicId: lGYB54ZITxeAoM-v6hsRRw	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: mesatech.solicitudes.estados	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.estados	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.solicitudes.estados	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+Topic: mesatech.catalogo.prioridades	TopicId: 9SyoCwZFQtOwBIQdP1bXWA	PartitionCount: 3	ReplicationFactor: 1	Configs: min.insync.replicas=1
+	Topic: mesatech.catalogo.prioridades	Partition: 0	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.catalogo.prioridades	Partition: 1	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+	Topic: mesatech.catalogo.prioridades	Partition: 2	Leader: 1	Replicas: 1	Isr: 1	Elr: 	LastKnownElr: 
+
+--- RDS CATALOGO (catalogo_db) ---
+ERROR 1045 (28000): Access denied for user 'admin'@'172.31.19.201' (using password: YES)
+
+--- RDS SOLICITUDES (solicitudes_db) ---
+ERROR 1045 (28000): Access denied for user 'admin'@'172.31.31.77' (using password: YES)
+
+--- RDS REVALIDACION LIMPIA ---
+=== CATALOGO ===
+mysql_version
+8.4.11
+Database
+catalogo_db
+information_schema
+mysql
+performance_schema
+sys
+=== SOLICITUDES ===
+mysql_version
+8.4.11
+Database
+information_schema
+mysql
+performance_schema
+solicitudes_db
+sys

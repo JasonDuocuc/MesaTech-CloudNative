@@ -1,0 +1,251 @@
+﻿=== F7 REGRESION FINAL (2026-12-02T01:57:40.5478647-03:00) ===
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< cl.mesatech:bff >---------------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ bff ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ bff ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 15 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ bff ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ bff ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ bff ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.mesatech.bff.BffApplicationTests
+01:57:46.737 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.mesatech.bff.BffApplicationTests]: BffApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+01:57:46.844 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.mesatech.bff.BffApplication for test class cl.mesatech.bff.BffApplicationTests
+01:57:46.937 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [cl.mesatech.bff.BffApplicationTests]: BffApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+01:57:46.938 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration cl.mesatech.bff.BffApplication for test class cl.mesatech.bff.BffApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-02T01:57:47.272-03:00  INFO 22560 --- [bff] [           main] cl.mesatech.bff.BffApplicationTests      : Starting BffApplicationTests using Java 21.0.13.1 with PID 22560 (started by Jason in C:\Users\Jason\OneDrive\Escritorio\Cloud native\MesaTech_EP3_Antigravity\MesaTech-CloudNative\backend\bff)
+2026-12-02T01:57:47.273-03:00  INFO 22560 --- [bff] [           main] cl.mesatech.bff.BffApplicationTests      : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T01:57:49.227-03:00  INFO 22560 --- [bff] [           main] cl.mesatech.bff.BffApplicationTests      : Started BffApplicationTests in 2.227 seconds (process running for 3.473)
+.\mvnw.cmd : Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future 
+releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: 
+https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+En línea: 8 Carácter: 1
++ .\mvnw.cmd test 2>&1 | Out-String | Add-Content -Path $regOut -Encodi ...
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Mockito is curr...ockito.html#0.3:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: A Java agent has been loaded dynamically 
+(C:\Users\Jason\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.484 s -- in cl.mesatech.bff.BffApplicationTests
+[INFO] Running cl.mesatech.bff.BffSecurityTests
+2026-12-02T01:57:50.020-03:00  INFO 22560 --- [bff] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [cl.mesatech.bff.BffSecurityTests]: BffSecurityTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-02T01:57:50.028-03:00  INFO 22560 --- [bff] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration cl.mesatech.bff.BffApplication for test class cl.mesatech.bff.BffSecurityTests
+2026-12-02T01:57:50.028-03:00  INFO 22560 --- [bff] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [cl.mesatech.bff.BffSecurityTests]: BffSecurityTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-02T01:57:50.031-03:00  INFO 22560 --- [bff] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration cl.mesatech.bff.BffApplication for test class cl.mesatech.bff.BffSecurityTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-02T01:57:50.077-03:00  INFO 22560 --- [bff] [           main] cl.mesatech.bff.BffSecurityTests         : Starting BffSecurityTests using Java 21.0.13.1 with PID 22560 (started by Jason in C:\Users\Jason\OneDrive\Escritorio\Cloud native\MesaTech_EP3_Antigravity\MesaTech-CloudNative\backend\bff)
+2026-12-02T01:57:50.078-03:00  INFO 22560 --- [bff] [           main] cl.mesatech.bff.BffSecurityTests         : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T01:57:51.037-03:00  INFO 22560 --- [bff] [           main] cl.mesatech.bff.BffSecurityTests         : Started BffSecurityTests in 0.999 seconds (process running for 5.283)
+2026-12-02T01:57:51.113-03:00  INFO 22560 --- [bff] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-02T01:57:51.115-03:00  INFO 22560 --- [bff] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-02T01:57:51.116-03:00  INFO 22560 --- [bff] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.457 s -- in cl.mesatech.bff.BffSecurityTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.730 s
+[INFO] Finished at: 2026-12-02T01:57:52-03:00
+[INFO] ------------------------------------------------------------------------
+
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< cl.mesatech:catalogo-service >--------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ catalogo-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ catalogo-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 34 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ catalogo-service ---
+[INFO] skip non existing resourceDirectory C:\Users\Jason\OneDrive\Escritorio\Cloud native\MesaTech_EP3_Antigravity\MesaTech-CloudNative\backend\catalogo-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ catalogo-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ catalogo-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.mesatech.catalogo_service.kafka.ContratoKafkaTest
+01:58:01.963 [main] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 9.1.3.Final
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.450 s -- in cl.mesatech.catalogo_service.kafka.ContratoKafkaTest
+[INFO] Running cl.mesatech.catalogo_service.kafka.KafkaListenersTest
+.\mvnw.cmd : Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future 
+releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: 
+https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+En línea: 12 Carácter: 1
++ .\mvnw.cmd '-Dtest=ReglasKafkaTest,ContratoKafkaTest,KafkaListenersTe ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Mockito is curr...ockito.html#0.3:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: A Java agent has been loaded dynamically 
+(C:\Users\Jason\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.361 s -- in cl.mesatech.catalogo_service.kafka.KafkaListenersTest
+[INFO] Running cl.mesatech.catalogo_service.kafka.ReglasKafkaTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.003 s -- in cl.mesatech.catalogo_service.kafka.ReglasKafkaTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  9.908 s
+[INFO] Finished at: 2026-12-02T01:58:03-03:00
+[INFO] ------------------------------------------------------------------------
+
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< cl.mesatech:solicitudes-service >-------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ solicitudes-service ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ solicitudes-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 41 source files with javac [debug parameters release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ solicitudes-service ---
+[INFO] skip non existing resourceDirectory C:\Users\Jason\OneDrive\Escritorio\Cloud native\MesaTech_EP3_Antigravity\MesaTech-CloudNative\backend\solicitudes-service\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ solicitudes-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 4 source files with javac [debug parameters release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ solicitudes-service ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cl.mesatech.solicitudes_service.kafka.ContratoKafkaTest
+01:58:10.802 [main] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 9.1.3.Final
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.465 s -- in cl.mesatech.solicitudes_service.kafka.ContratoKafkaTest
+[INFO] Running cl.mesatech.solicitudes_service.kafka.KafkaListenersTest
+.\mvnw.cmd : Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future 
+releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: 
+https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+En línea: 16 Carácter: 1
++ .\mvnw.cmd '-Dtest=ReglasKafkaTest,ContratoKafkaTest,KafkaListenersTe ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Mockito is curr...ockito.html#0.3:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: A Java agent has been loaded dynamically 
+(C:\Users\Jason\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has 
+been appended
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.368 s -- in cl.mesatech.solicitudes_service.kafka.KafkaListenersTest
+[INFO] Running cl.mesatech.solicitudes_service.kafka.ReglasKafkaTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.002 s -- in cl.mesatech.solicitudes_service.kafka.ReglasKafkaTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.062 s
+[INFO] Finished at: 2026-12-02T01:58:12-03:00
+[INFO] ------------------------------------------------------------------------
+
+
+> frontend@0.0.0 build
+> tsc -b && vite build
+
+[36mvite v8.3.0 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 193 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.46 kB │ gzip:   0.29 kB
+dist/assets/index-DpzdJbaf.css    5.63 kB │ gzip:   1.90 kB
+dist/assets/index-D4xDEqjD.js   493.45 kB │ gzip: 137.56 kB
+
+[32m✓ built in 249ms[39m
+
+
+--- AWS LIVE ---
+[184.193.105.51]
+mesatech-catalogo=Up 59 minutes
+mesatech-bff=Up 59 minutes
+[34.198.190.254]
+mesatech-solicitudes=Up 53 minutes
+[184.193.102.173]
+mesatech-rabbitmq=Up 59 minutes
+[52.72.177.181]
+mesatech-kafka=Up About an hour
+BFF_OK=True CAT_OK=True SOL_OK=True FE_OK=True GW_UNAUTH=401 SPA_HTTP=200
