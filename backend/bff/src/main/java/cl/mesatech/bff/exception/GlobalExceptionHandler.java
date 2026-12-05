@@ -20,7 +20,7 @@ public class GlobalExceptionHandler {
         return Map.of("error", mensaje, "mensaje", mensaje);
     }
 
-    /** Respeta 400/404/409 que responde el microservicio (los 5xx ya vienen convertidos a 502). */
+    
     @ExceptionHandler(DownstreamException.class)
     ResponseEntity<String> downstream(DownstreamException e) {
         return ResponseEntity.status(e.getStatus())
@@ -43,7 +43,7 @@ public class GlobalExceptionHandler {
         return ResponseEntity.status(e.getStatusCode()).body(cuerpo("Recurso no encontrado o inválido"));
     }
 
-    /** Microservicio caído o sin respuesta. */
+    
     @ExceptionHandler(ResourceAccessException.class)
     ResponseEntity<Map<String, String>> unreachable(ResourceAccessException e) {
         return ResponseEntity.status(HttpStatus.BAD_GATEWAY).body(cuerpo("Servicio no disponible"));

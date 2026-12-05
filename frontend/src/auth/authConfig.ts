@@ -1,9 +1,5 @@
 import { type Configuration, LogLevel } from "@azure/msal-browser";
-
-// Los IDs de Entra ID se leen desde variables de entorno (.env.local, no versionado).
-// Copia .env.example a .env.local y completa los valores de tu tenant.
-function requerida(nombre: string): string {
-    const valor = import.meta.env[nombre] as string | undefined;
+function requerida(nombre: string, valor: string | undefined): string {
     if (!valor) {
         throw new Error(
             `Falta la variable ${nombre}. Copia .env.example a .env.local y completa los valores.`
@@ -12,9 +8,9 @@ function requerida(nombre: string): string {
     return valor;
 }
 
-const FRONTEND_CLIENT_ID = requerida("VITE_FRONTEND_CLIENT_ID");
-const TENANT_ID = requerida("VITE_TENANT_ID");
-const API_CLIENT_ID = requerida("VITE_API_CLIENT_ID");
+const FRONTEND_CLIENT_ID = requerida("VITE_FRONTEND_CLIENT_ID", import.meta.env.VITE_FRONTEND_CLIENT_ID);
+const TENANT_ID = requerida("VITE_TENANT_ID", import.meta.env.VITE_TENANT_ID);
+const API_CLIENT_ID = requerida("VITE_API_CLIENT_ID", import.meta.env.VITE_API_CLIENT_ID);
 const REDIRECT_URI =
     (import.meta.env.VITE_REDIRECT_URI as string | undefined) ?? "http://localhost:3000";
 
@@ -44,8 +40,6 @@ export const msalConfig: Configuration = {
         },
     },
 };
-
-// Scope acordado en el contrato de integración: el BFF exige SCOPE_access_as_user.
 export const loginRequest = {
     scopes: [`api://${API_CLIENT_ID}/access_as_user`],
 };

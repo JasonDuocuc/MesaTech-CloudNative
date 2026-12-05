@@ -1,7 +1,7 @@
 import { msalInstance } from "../auth/msalInstance";
 import { apiTokenRequest } from "../auth/authConfig";
 
-const API_BASE_URL = "https://PENDIENTE-configurar-api-gateway.amazonaws.com";
+const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? "";
 
 async function getAccessToken(): Promise<string> {
     const account = msalInstance.getActiveAccount();

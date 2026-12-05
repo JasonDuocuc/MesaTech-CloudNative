@@ -11,7 +11,7 @@ final class DownstreamCaller {
 
     private DownstreamCaller() {}
 
-    /** 4xx del microservicio se propagan igual; 5xx se convierten en 502 sin filtrar su mensaje interno. */
+    
     static <T> T call(Supplier<T> s) {
         try {
             return s.get();

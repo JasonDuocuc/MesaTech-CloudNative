@@ -17,6 +17,9 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.time.LocalDateTime;
+import java.time.Instant;
+import java.util.UUID;
+import cl.mesatech.solicitudes_service.kafka.*;
 import java.util.List;
 
 @Service
@@ -25,13 +28,15 @@ public class SolicitudService {
 
     private final SolicitudRepository solicitudRepository;
     private final AtencionRepository atencionRepository;
+    private final KafkaOutbox kafkaOutbox;
 
     public SolicitudService(
             SolicitudRepository solicitudRepository,
-            AtencionRepository atencionRepository) {
+            AtencionRepository atencionRepository, KafkaOutbox kafkaOutbox) {
 
         this.solicitudRepository = solicitudRepository;
         this.atencionRepository = atencionRepository;
+        this.kafkaOutbox = kafkaOutbox;
     }
 
     public SolicitudResponse crear(CrearSolicitudRequest request) {
@@ -54,6 +59,7 @@ public class SolicitudService {
         solicitud.setEstado(EstadoSolicitud.CREADA);
 
         Solicitud guardada = solicitudRepository.save(solicitud);
+        kafkaOutbox.registrar(Topicos.CREADAS, new SolicitudCreada(UUID.randomUUID().toString(), "SOLICITUD_CREADA", Instant.now(), guardada.getId(), guardada.getPrioridadNombre()));
 
         return convertirResponse(guardada);
     }
@@ -99,7 +105,7 @@ public class SolicitudService {
             Long id,
             AsignarSolicitudRequest request) {
 
-        Solicitud solicitud = buscarSolicitud(id);
+        Solicitud solicitud = solicitudRepository.buscarParaActualizar(id).orElseThrow(() -> new RecursoNoEncontradoException("Solicitud no encontrada: " + id));
 
         if (solicitud.getEstado() != EstadoSolicitud.CREADA) {
             throw new ReglaNegocioException(
@@ -119,7 +125,7 @@ public class SolicitudService {
         solicitud.setEstado(EstadoSolicitud.ASIGNADA);
 
         Solicitud actualizada = solicitudRepository.save(solicitud);
-
+        kafkaOutbox.registrar(Topicos.ESTADOS, new SolicitudEstado(UUID.randomUUID().toString(), "SOLICITUD_ESTADO_CAMBIADO", Instant.now(), id, EstadoSolicitud.CREADA.name(), EstadoSolicitud.ASIGNADA.name()));
         return convertirResponse(actualizada);
     }
 
@@ -127,7 +133,7 @@ public class SolicitudService {
             Long id,
             CambiarEstadoRequest request) {
 
-        Solicitud solicitud = buscarSolicitud(id);
+        Solicitud solicitud = solicitudRepository.buscarParaActualizar(id).orElseThrow(() -> new RecursoNoEncontradoException("Solicitud no encontrada: " + id));
 
         EstadoSolicitud estadoActual = solicitud.getEstado();
         EstadoSolicitud estadoNuevo = request.getEstado();
@@ -156,7 +162,7 @@ public class SolicitudService {
         solicitud.setEstado(estadoNuevo);
 
         Solicitud actualizada = solicitudRepository.save(solicitud);
-
+        kafkaOutbox.registrar(Topicos.ESTADOS, new SolicitudEstado(UUID.randomUUID().toString(), "SOLICITUD_ESTADO_CAMBIADO", Instant.now(), id, estadoActual.name(), estadoNuevo.name()));
         return convertirResponse(actualizada);
     }
 
@@ -164,7 +170,7 @@ public class SolicitudService {
             Long id,
             CrearAtencionRequest request) {
 
-        Solicitud solicitud = buscarSolicitud(id);
+        Solicitud solicitud = solicitudRepository.buscarParaActualizar(id).orElseThrow(() -> new RecursoNoEncontradoException("Solicitud no encontrada: " + id));
 
         if (solicitud.getEstado() == EstadoSolicitud.CREADA) {
             throw new ReglaNegocioException(
