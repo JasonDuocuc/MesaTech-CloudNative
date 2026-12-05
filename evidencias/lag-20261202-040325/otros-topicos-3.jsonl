@@ -1,0 +1,2 @@
+{"topico": "mesatech.solicitudes.estados", "key": "910000", "eventId": "9c5cca6b-b510-4937-b458-dfaac08927aa", "fechaEvento": "2026-12-02T04:04:27.861037+00:00", "tipoEvento": "SOLICITUD_ESTADO_CAMBIADO", "solicitudId": 910000, "estadoAnterior": "EN_PROCESO", "estadoNuevo": "RESUELTA"}
+{"topico": "mesatech.catalogo.prioridades", "key": "910000", "eventId": "72c26a95-93b0-4c47-95f7-042e054a6597", "fechaEvento": "2026-12-02T04:04:31.043819+00:00", "tipoEvento": "PRIORIDAD_MODIFICADA", "prioridadId": 910000, "nombreAnterior": "Alta", "nombreNuevo": "Urgente"}

@@ -1,0 +1,183 @@
+﻿=== F3 DESPLIEGUE BACKENDS (2026-12-02T00:20:33.9305682-03:00) ===
+
+--- SOLICITUDES ---
+ Container mesatech-solicitudes  Recreate
+ Container mesatech-solicitudes  Recreated
+ Container mesatech-solicitudes  Starting
+ Container mesatech-solicitudes  Started
+SOLICITUDES_UP_OK
+NAME                   IMAGE             COMMAND               SERVICE       CREATED          STATUS          PORTS
+mesatech-solicitudes   aws-solicitudes   "java -jar app.jar"   solicitudes   23 seconds ago   Up 18 seconds   
+--- GET /internal/solicitudes ---
+[]
+--- LOGS SOLICITUDES ---
+2026-12-02 03:20:58.709 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] Request joining group due to: need to re-join with the given member-id: consumer-mesatech-estados-ep3-4-e33dd127-9a4c-4e1c-a17f-bd955cb15046
+2026-12-02 03:20:58.710 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] (Re-)joining group
+2026-12-02 03:20:58.714 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Successfully joined group with generation Generation{generationId=1, memberId='consumer-mesatech-creadas-ep3-1-7ddca729-b093-4696-98ed-650a45ee7c34', protocol='range'}
+2026-12-02 03:20:58.714 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Successfully joined group with generation Generation{generationId=1, memberId='consumer-mesatech-estados-ep3-5-b13176a4-2193-4de3-933d-86e510e0d258', protocol='range'}
+2026-12-02 03:20:58.714 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Successfully joined group with generation Generation{generationId=1, memberId='consumer-mesatech-creadas-ep3-3-1982c1c2-86cd-4ff8-818b-e4809846a15d', protocol='range'}
+2026-12-02 03:20:58.722 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] SyncGroup failed: The group began another rebalance. Need to re-join the group. Sent generation was Generation{generationId=1, memberId='consumer-mesatech-creadas-ep3-3-1982c1c2-86cd-4ff8-818b-e4809846a15d', protocol='range'}
+2026-12-02 03:20:58.722 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Request joining group due to: rebalance failed due to 'The group is rebalancing, so a rejoin is needed.' (RebalanceInProgressException)
+2026-12-02 03:20:58.723 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] (Re-)joining group
+2026-12-02 03:20:58.729 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Finished assignment for group at generation 1: {consumer-mesatech-estados-ep3-5-b13176a4-2193-4de3-933d-86e510e0d258=Assignment(partitions=[mesatech.solicitudes.estados-0, mesatech.solicitudes.estados-1, mesatech.solicitudes.estados-2])}
+2026-12-02 03:20:58.729 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Finished assignment for group at generation 1: {consumer-mesatech-creadas-ep3-3-1982c1c2-86cd-4ff8-818b-e4809846a15d=Assignment(partitions=[mesatech.solicitudes.creadas-2]), consumer-mesatech-creadas-ep3-1-7ddca729-b093-4696-98ed-650a45ee7c34=Assignment(partitions=[mesatech.solicitudes.creadas-0, mesatech.solicitudes.creadas-1])}
+2026-12-02 03:20:58.735 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] SyncGroup failed: The group began another rebalance. Need to re-join the group. Sent generation was Generation{generationId=1, memberId='consumer-mesatech-estados-ep3-5-b13176a4-2193-4de3-933d-86e510e0d258', protocol='range'}
+2026-12-02 03:20:58.735 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Request joining group due to: rebalance failed due to 'The group is rebalancing, so a rejoin is needed.' (RebalanceInProgressException)
+2026-12-02 03:20:58.736 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] SyncGroup failed: The group began another rebalance. Need to re-join the group. Sent generation was Generation{generationId=1, memberId='consumer-mesatech-creadas-ep3-1-7ddca729-b093-4696-98ed-650a45ee7c34', protocol='range'}
+2026-12-02 03:20:58.736 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] (Re-)joining group
+2026-12-02 03:20:58.737 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Request joining group due to: rebalance failed due to 'The group is rebalancing, so a rejoin is needed.' (RebalanceInProgressException)
+2026-12-02 03:20:58.738 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] (Re-)joining group
+2026-12-02 03:20:58.739 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] Successfully joined group with generation Generation{generationId=2, memberId='consumer-mesatech-estados-ep3-4-e33dd127-9a4c-4e1c-a17f-bd955cb15046', protocol='range'}
+2026-12-02 03:20:58.739 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-6, groupId=mesatech-estados-ep3] Successfully joined group with generation Generation{generationId=2, memberId='consumer-mesatech-estados-ep3-6-07d633bb-0aca-423c-8451-4e17c936be1b', protocol='range'}
+2026-12-02 03:20:58.739 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Successfully joined group with generation Generation{generationId=2, memberId='consumer-mesatech-estados-ep3-5-b13176a4-2193-4de3-933d-86e510e0d258', protocol='range'}
+2026-12-02 03:20:58.740 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Finished assignment for group at generation 2: {consumer-mesatech-estados-ep3-5-b13176a4-2193-4de3-933d-86e510e0d258=Assignment(partitions=[mesatech.solicitudes.estados-1]), consumer-mesatech-estados-ep3-4-e33dd127-9a4c-4e1c-a17f-bd955cb15046=Assignment(partitions=[mesatech.solicitudes.estados-0]), consumer-mesatech-estados-ep3-6-07d633bb-0aca-423c-8451-4e17c936be1b=Assignment(partitions=[mesatech.solicitudes.estados-2])}
+2026-12-02 03:20:58.742 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Successfully joined group with generation Generation{generationId=2, memberId='consumer-mesatech-creadas-ep3-3-1982c1c2-86cd-4ff8-818b-e4809846a15d', protocol='range'}
+2026-12-02 03:20:58.743 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Successfully joined group with generation Generation{generationId=2, memberId='consumer-mesatech-creadas-ep3-1-7ddca729-b093-4696-98ed-650a45ee7c34', protocol='range'}
+2026-12-02 03:20:58.743 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-2, groupId=mesatech-creadas-ep3] Successfully joined group with generation Generation{generationId=2, memberId='consumer-mesatech-creadas-ep3-2-d473bd22-9432-42e1-af6a-0e04dfd8a8fa', protocol='range'}
+2026-12-02 03:20:58.743 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Finished assignment for group at generation 2: {consumer-mesatech-creadas-ep3-3-1982c1c2-86cd-4ff8-818b-e4809846a15d=Assignment(partitions=[mesatech.solicitudes.creadas-2]), consumer-mesatech-creadas-ep3-2-d473bd22-9432-42e1-af6a-0e04dfd8a8fa=Assignment(partitions=[mesatech.solicitudes.creadas-1]), consumer-mesatech-creadas-ep3-1-7ddca729-b093-4696-98ed-650a45ee7c34=Assignment(partitions=[mesatech.solicitudes.creadas-0])}
+2026-12-02 03:20:58.750 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Successfully synced group in generation Generation{generationId=2, memberId='consumer-mesatech-estados-ep3-5-b13176a4-2193-4de3-933d-86e510e0d258', protocol='range'}
+2026-12-02 03:20:58.751 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Notifying assignor about the new Assignment(partitions=[mesatech.solicitudes.estados-1])
+2026-12-02 03:20:58.749 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] Successfully synced group in generation Generation{generationId=2, memberId='consumer-mesatech-estados-ep3-4-e33dd127-9a4c-4e1c-a17f-bd955cb15046', protocol='range'}
+2026-12-02 03:20:58.755 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] Notifying assignor about the new Assignment(partitions=[mesatech.solicitudes.estados-0])
+2026-12-02 03:20:58.752 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-6, groupId=mesatech-estados-ep3] Successfully synced group in generation Generation{generationId=2, memberId='consumer-mesatech-estados-ep3-6-07d633bb-0aca-423c-8451-4e17c936be1b', protocol='range'}
+2026-12-02 03:20:58.755 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-6, groupId=mesatech-estados-ep3] Notifying assignor about the new Assignment(partitions=[mesatech.solicitudes.estados-2])
+2026-12-02 03:20:58.756 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Successfully synced group in generation Generation{generationId=2, memberId='consumer-mesatech-creadas-ep3-3-1982c1c2-86cd-4ff8-818b-e4809846a15d', protocol='range'}
+2026-12-02 03:20:58.756 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Notifying assignor about the new Assignment(partitions=[mesatech.solicitudes.creadas-2])
+2026-12-02 03:20:58.752 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-2, groupId=mesatech-creadas-ep3] Successfully synced group in generation Generation{generationId=2, memberId='consumer-mesatech-creadas-ep3-2-d473bd22-9432-42e1-af6a-0e04dfd8a8fa', protocol='range'}
+2026-12-02 03:20:58.756 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-2, groupId=mesatech-creadas-ep3] Notifying assignor about the new Assignment(partitions=[mesatech.solicitudes.creadas-1])
+2026-12-02 03:20:58.753 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Successfully synced group in generation Generation{generationId=2, memberId='consumer-mesatech-creadas-ep3-1-7ddca729-b093-4696-98ed-650a45ee7c34', protocol='range'}
+2026-12-02 03:20:58.757 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Notifying assignor about the new Assignment(partitions=[mesatech.solicitudes.creadas-0])
+2026-12-02 03:20:58.761 INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Adding newly assigned partitions: [mesatech.solicitudes.creadas-0]
+2026-12-02 03:20:58.763 INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] Adding newly assigned partitions: [mesatech.solicitudes.estados-0]
+2026-12-02 03:20:58.763 INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Adding newly assigned partitions: [mesatech.solicitudes.estados-1]
+2026-12-02 03:20:58.765 INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-mesatech-estados-ep3-6, groupId=mesatech-estados-ep3] Adding newly assigned partitions: [mesatech.solicitudes.estados-2]
+2026-12-02 03:20:58.766 INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Adding newly assigned partitions: [mesatech.solicitudes.creadas-2]
+2026-12-02 03:20:58.767 INFO  o.a.k.c.c.i.ConsumerRebalanceListenerInvoker - [Consumer clientId=consumer-mesatech-creadas-ep3-2, groupId=mesatech-creadas-ep3] Adding newly assigned partitions: [mesatech.solicitudes.creadas-1]
+2026-12-02 03:20:58.776 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-6, groupId=mesatech-estados-ep3] Found no committed offset for partition mesatech.solicitudes.estados-2
+2026-12-02 03:20:58.777 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] Found no committed offset for partition mesatech.solicitudes.estados-0
+2026-12-02 03:20:58.779 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Found no committed offset for partition mesatech.solicitudes.creadas-2
+2026-12-02 03:20:58.777 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Found no committed offset for partition mesatech.solicitudes.creadas-0
+2026-12-02 03:20:58.782 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Found no committed offset for partition mesatech.solicitudes.estados-1
+2026-12-02 03:20:58.786 INFO  o.a.k.c.c.i.ConsumerCoordinator - [Consumer clientId=consumer-mesatech-creadas-ep3-2, groupId=mesatech-creadas-ep3] Found no committed offset for partition mesatech.solicitudes.creadas-1
+2026-12-02 03:20:58.814 INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-mesatech-creadas-ep3-2, groupId=mesatech-creadas-ep3] Resetting offset for partition mesatech.solicitudes.creadas-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[172.31.19.98:9092 (id: 1 rack: null isFenced: false)], epoch=2}}.
+2026-12-02 03:20:58.814 INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-mesatech-creadas-ep3-3, groupId=mesatech-creadas-ep3] Resetting offset for partition mesatech.solicitudes.creadas-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[172.31.19.98:9092 (id: 1 rack: null isFenced: false)], epoch=2}}.
+2026-12-02 03:20:58.817 INFO  o.s.k.l.KafkaMessageListenerContainer - mesatech-creadas-ep3: partitions assigned: [mesatech.solicitudes.creadas-2]
+2026-12-02 03:20:58.817 INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-mesatech-estados-ep3-4, groupId=mesatech-estados-ep3] Resetting offset for partition mesatech.solicitudes.estados-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[172.31.19.98:9092 (id: 1 rack: null isFenced: false)], epoch=2}}.
+2026-12-02 03:20:58.818 INFO  o.s.k.l.KafkaMessageListenerContainer - mesatech-estados-ep3: partitions assigned: [mesatech.solicitudes.estados-0]
+2026-12-02 03:20:58.817 INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-mesatech-creadas-ep3-1, groupId=mesatech-creadas-ep3] Resetting offset for partition mesatech.solicitudes.creadas-0 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[172.31.19.98:9092 (id: 1 rack: null isFenced: false)], epoch=2}}.
+2026-12-02 03:20:58.818 INFO  o.s.k.l.KafkaMessageListenerContainer - mesatech-creadas-ep3: partitions assigned: [mesatech.solicitudes.creadas-0]
+2026-12-02 03:20:58.819 INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-mesatech-estados-ep3-5, groupId=mesatech-estados-ep3] Resetting offset for partition mesatech.solicitudes.estados-1 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[172.31.19.98:9092 (id: 1 rack: null isFenced: false)], epoch=2}}.
+2026-12-02 03:20:58.819 INFO  o.s.k.l.KafkaMessageListenerContainer - mesatech-estados-ep3: partitions assigned: [mesatech.solicitudes.estados-1]
+2026-12-02 03:20:58.822 INFO  o.a.k.c.c.i.SubscriptionState - [Consumer clientId=consumer-mesatech-estados-ep3-6, groupId=mesatech-estados-ep3] Resetting offset for partition mesatech.solicitudes.estados-2 to position FetchPosition{offset=0, offsetEpoch=Optional.empty, currentLeader=LeaderAndEpoch{leader=Optional[172.31.19.98:9092 (id: 1 rack: null isFenced: false)], epoch=2}}.
+2026-12-02 03:20:58.823 INFO  o.s.k.l.KafkaMessageListenerContainer - mesatech-estados-ep3: partitions assigned: [mesatech.solicitudes.estados-2]
+2026-12-02 03:20:58.823 INFO  o.s.k.l.KafkaMessageListenerContainer - mesatech-creadas-ep3: partitions assigned: [mesatech.solicitudes.creadas-1]
+
+
+--- CATALOGO Y BFF ---
+ Container mesatech-catalogo  Recreate
+ Container mesatech-bff  Recreate
+ Container mesatech-bff  Recreated
+ Container mesatech-catalogo  Recreated
+ Container mesatech-bff  Starting
+ Container mesatech-catalogo  Starting
+ Container mesatech-catalogo  Started
+ Container mesatech-bff  Started
+CATALOGO_BFF_UP_OK
+NAME                IMAGE          COMMAND               SERVICE    CREATED          STATUS          PORTS
+mesatech-bff        aws-bff        "java -jar app.jar"   bff        23 seconds ago   Up 21 seconds   
+mesatech-catalogo   aws-catalogo   "java -jar app.jar"   catalogo   23 seconds ago   Up 21 seconds   
+--- GET /internal/catalogo ---
+{"categorias":[],"prioridades":[]}
+--- GET /v1/catalogo sin token ---
+HTTP/1.1 401 
+WWW-Authenticate: Bearer resource_metadata="http://127.0.0.1:8080/.well-known/oauth-protected-resource"
+X-Content-Type-Options: nosniff
+X-XSS-Protection: 0
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Pragma: no-cache
+Expires: 0
+X-Frame-Options: DENY
+Content-Length: 0
+Date: Wed, 02 Dec 2026 03:21:27 GMT
+--- GET /internal/solicitudes desde Catalogo ---
+[]
+--- LOGS CATALOGO ---
+	sasl.oauthbearer.client.credentials.client.secret = null
+	sasl.oauthbearer.clock.skew.seconds = 30
+	sasl.oauthbearer.expected.audience = []
+	sasl.oauthbearer.expected.issuer = null
+	sasl.oauthbearer.header.urlencode = false
+	sasl.oauthbearer.jwks.endpoint.refresh.ms = 3600000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.max.ms = 10000
+	sasl.oauthbearer.jwks.endpoint.retry.backoff.ms = 100
+	sasl.oauthbearer.jwks.endpoint.url = null
+	sasl.oauthbearer.jwt.retriever.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtRetriever
+	sasl.oauthbearer.jwt.validator.class = class org.apache.kafka.common.security.oauthbearer.DefaultJwtValidator
+	sasl.oauthbearer.scope = null
+	sasl.oauthbearer.scope.claim.name = scope
+	sasl.oauthbearer.sub.claim.name = sub
+	sasl.oauthbearer.token.endpoint.url = null
+	security.protocol = PLAINTEXT
+	security.providers = null
+	send.buffer.bytes = 131072
+	session.timeout.ms = 45000
+	share.acknowledgement.mode = implicit
+	share.acquire.mode = BATCH_OPTIMIZED
+	socket.connection.setup.timeout.max.ms = 30000
+	socket.connection.setup.timeout.ms = 10000
+	ssl.cipher.suites = []
+	ssl.enabled.protocols = [TLSv1.2, TLSv1.3]
+	ssl.endpoint.identification.algorithm = https
+	ssl.engine.factory.class = null
+	ssl.key.password = null
+	ssl.keymanager.algorithm = SunX509
+	ssl.keystore.certificate.chain = null
+	ssl.keystore.key = null
+	ssl.keystore.location = null
+	ssl.keystore.password = null
+	ssl.keystore.type = JKS
+	ssl.protocol = TLSv1.3
+	ssl.provider = null
+	ssl.secure.random.implementation = null
+	ssl.trustmanager.algorithm = PKIX
+	ssl.truststore.certificates = null
+	ssl.truststore.location = null
+	ssl.truststore.password = null
+	ssl.truststore.type = JKS
+	value.deserializer = class cl.mesatech.catalogo_service.kafka.EventoDeserializer
+
+2026-12-02 03:21:26.811 INFO  o.a.k.c.t.i.KafkaMetricsCollector - initializing Kafka metrics collector
+2026-12-02 03:21:26.879 INFO  o.a.kafka.common.utils.AppInfoParser - Kafka version: 4.2.1
+2026-12-02 03:21:26.880 INFO  o.a.kafka.common.utils.AppInfoParser - Kafka commitId: 92f61c44867f39dc
+2026-12-02 03:21:26.880 INFO  o.a.kafka.common.utils.AppInfoParser - Kafka startTimeMs: 1796181686879
+2026-12-02 03:21:26.880 INFO  o.a.k.c.c.i.ClassicKafkaConsumer - [Consumer clientId=consumer-mesatech-prioridades-ep3-3, groupId=mesatech-prioridades-ep3] Subscribed to topic(s): mesatech.catalogo.prioridades
+2026-12-02 03:21:27.048 INFO  c.m.c.CatalogoServiceApplication - Started CatalogoServiceApplication in 19.136 seconds (process running for 21.303)
+--- LOGS BFF ---
+Picked up JAVA_TOOL_OPTIONS: -Xms128m -Xmx512m -Duser.timezone=UTC
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-12-02T03:21:09.280Z  INFO 1 --- [bff] [           main] cl.mesatech.bff.BffApplication           : Starting BffApplication v0.0.1-SNAPSHOT using Java 17.0.21.1 with PID 1 (/app/app.jar started by ? in /app)
+2026-12-02T03:21:09.299Z  INFO 1 --- [bff] [           main] cl.mesatech.bff.BffApplication           : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T03:21:14.200Z  INFO 1 --- [bff] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-02T03:21:14.296Z  INFO 1 --- [bff] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T03:21:14.298Z  INFO 1 --- [bff] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-12-02T03:21:14.387Z  INFO 1 --- [bff] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4811 ms
+2026-12-02T03:21:18.228Z  INFO 1 --- [bff] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T03:21:18.263Z  INFO 1 --- [bff] [           main] cl.mesatech.bff.BffApplication           : Started BffApplication in 10.725 seconds (process running for 12.517)
+2026-12-02T03:21:26.896Z  INFO 1 --- [bff] [0.1-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T03:21:26.897Z  INFO 1 --- [bff] [0.1-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-02T03:21:26.905Z  INFO 1 --- [bff] [0.1-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 5 ms
+
+
+--- TABLAS catalogo_db ---
+Tables_in_catalogo_db categorias kafka_outbox kafka_resultados outbox_eventos prioridades
+--- TABLAS solicitudes_db ---
+Tables_in_solicitudes_db atenciones categorias_locales kafka_outbox kafka_resultados solicitudes

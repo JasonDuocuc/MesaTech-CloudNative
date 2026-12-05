@@ -42,7 +42,7 @@ public class SolicitudesController {
     public ResponseEntity<Object> crear(@Valid @RequestBody CrearSolicitudRequest req,
                                         @AuthenticationPrincipal Jwt jwt) {
         CurrentUser u = CurrentUser.from(jwt);
-        var cat = catalogo.categoria(req.categoriaId());   // 404 si no existe
+        var cat = catalogo.categoria(req.categoriaId());
         var pri = catalogo.prioridad(req.prioridadId());
 
         Map<String, Object> body = new HashMap<>();

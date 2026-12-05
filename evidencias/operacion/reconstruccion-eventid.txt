@@ -1,0 +1,26 @@
+﻿=== RECONSTRUCCION POR EVENTID (CP14) ===
+
+--- 1. EXITO REAL DE NEGOCIO (Solicitud creada desde React: f9182e1a-6d50-4ada-a4c6-885b98b33435) ---
+utc=2026-12-02T04:44:21.991669460Z nivel=INFO servicio=solicitudes-service grupo=- topico=mesatech.solicitudes.creadas particion=0 offset=124 key=1 eventId=f9182e1a-6d50-4ada-a4c6-885b98b33435 resultado=ENVIO_CONFIRMADO
+utc=2026-12-02T04:44:22.097012124Z nivel=INFO servicio=solicitudes-service grupo=mesatech-creadas-ep3 topico=mesatech.solicitudes.creadas particion=0 offset=124 key=1 eventId=f9182e1a-6d50-4ada-a4c6-885b98b33435 resultado=GUARDADO detalle=ATENCION_PREFERENTE
+RDS solicitudes_db.kafka_resultados -> entidad_id=1, topico=mesatech.solicitudes.creadas, particion=0, kafka_offset=124, clave=1, decision=ATENCION_PREFERENTE, valor_nuevo=Alta
+
+--- 2. EXITO REAL DE NEGOCIO (Cambio estado solicitud 2 desde React: 7458a9be-5daf-47f7-b153-9f62d4772a7a) ---
+utc=2026-12-02T04:47:41.841809786Z nivel=INFO servicio=solicitudes-service grupo=- topico=mesatech.solicitudes.estados particion=2 offset=7 key=2 eventId=7458a9be-5daf-47f7-b153-9f62d4772a7a resultado=ENVIO_CONFIRMADO
+utc=2026-12-02T04:47:41.851333411Z nivel=INFO servicio=solicitudes-service grupo=mesatech-estados-ep3 topico=mesatech.solicitudes.estados particion=2 offset=7 key=2 eventId=7458a9be-5daf-47f7-b153-9f62d4772a7a resultado=GUARDADO detalle=SALE_DE_ATENCION
+RDS solicitudes_db.kafka_resultados -> entidad_id=2, topico=mesatech.solicitudes.estados, particion=2, kafka_offset=7, clave=2, decision=SALE_DE_ATENCION, valor_anterior=EN_PROCESO, valor_nuevo=RESUELTA
+
+--- 3. EXITO REAL DE NEGOCIO (Cambio prioridad 5 desde React: 1047ad2a-f9d1-4705-8c62-7cd8e335a6d5) ---
+utc=2026-12-02T04:52:16.406522115Z nivel=INFO servicio=catalogo-service grupo=- topico=mesatech.catalogo.prioridades particion=0 offset=2 key=5 eventId=1047ad2a-f9d1-4705-8c62-7cd8e335a6d5 resultado=ENVIO_CONFIRMADO
+utc=2026-12-02T04:52:16.420441706Z nivel=INFO servicio=catalogo-service grupo=mesatech-prioridades-ep3 topico=mesatech.catalogo.prioridades particion=0 offset=2 key=5 eventId=1047ad2a-f9d1-4705-8c62-7cd8e335a6d5 resultado=GUARDADO detalle=REQUIERE_REVISION
+RDS catalogo_db.kafka_resultados -> entidad_id=5, topico=mesatech.catalogo.prioridades, particion=0, kafka_offset=2, clave=5, decision=REQUIERE_REVISION, valor_anterior=Normal, valor_nuevo=Estandar
+
+--- 4. RECHAZO POR VALIDACION DTO Y SIGUIENTE VALIDO CON MISMA KEY (900001) ---
+utc=2026-12-02T03:24:28.417144991Z nivel=WARN servicio=catalogo-service grupo=mesatech-prioridades-ep3 topico=mesatech.catalogo.prioridades particion=1 offset=0 key=900001 eventId=27069ae1-905f-440f-952d-2a48f3936de7 resultado=RECHAZADO detalle=nombreNuevo:NotBlank
+utc=2026-12-02T03:24:28.570921668Z nivel=INFO servicio=catalogo-service grupo=mesatech-prioridades-ep3 topico=mesatech.catalogo.prioridades particion=1 offset=1 key=900001 eventId=43904784-a3be-45f7-a291-ee140e1f2474 resultado=GUARDADO detalle=REQUIERE_REVISION
+utc=2026-12-02T04:55:38.085919255Z nivel=WARN servicio=solicitudes-service grupo=mesatech-creadas-ep3 topico=mesatech.solicitudes.creadas particion=1 offset=128 key=900001 eventId=8d6d7bb1-a5e2-4403-b51c-fdb9bcc19775 resultado=RECHAZADO detalle=prioridadNombre:NotBlank
+utc=2026-12-02T04:55:38.103294428Z nivel=INFO servicio=solicitudes-service grupo=mesatech-creadas-ep3 topico=mesatech.solicitudes.creadas particion=1 offset=129 key=900001 eventId=b6a50e9f-d77d-48c5-8d4f-76fc7146f5f8 resultado=GUARDADO detalle=ATENCION_PREFERENTE
+utc=2026-12-02T04:55:40.905529599Z nivel=WARN servicio=solicitudes-service grupo=mesatech-estados-ep3 topico=mesatech.solicitudes.estados particion=1 offset=4 key=900001 eventId=e9f59446-8f2d-4796-8fba-6dc8df31d579 resultado=RECHAZADO detalle=estadoNuevo:Pattern
+utc=2026-12-02T04:55:40.922171334Z nivel=INFO servicio=solicitudes-service grupo=mesatech-estados-ep3 topico=mesatech.solicitudes.estados particion=1 offset=5 key=900001 eventId=d5bd082b-646b-4c3d-b9bd-815dfdc1ac1a resultado=GUARDADO detalle=SALE_DE_ATENCION
+utc=2026-12-02T04:55:43.744597037Z nivel=WARN servicio=catalogo-service grupo=mesatech-prioridades-ep3 topico=mesatech.catalogo.prioridades particion=1 offset=3 key=900001 eventId=d35ce39f-cfee-448d-afcb-e6991d3af14c resultado=RECHAZADO detalle=nombreNuevo:NotBlank
+utc=2026-12-02T04:55:43.762197897Z nivel=INFO servicio=catalogo-service grupo=mesatech-prioridades-ep3 topico=mesatech.catalogo.prioridades particion=1 offset=4 key=900001 eventId=0bcb34b5-a07f-4ee4-8ffc-999739f4b226 resultado=GUARDADO detalle=REQUIERE_REVISION

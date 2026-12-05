@@ -1,0 +1,13 @@
+FROM node:22-bookworm-slim AS build
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci
+COPY . .
+ARG VITE_TENANT_ID
+ARG VITE_FRONTEND_CLIENT_ID
+ARG VITE_API_CLIENT_ID
+ARG VITE_REDIRECT_URI
+ARG VITE_API_BASE_URL
+RUN npm run build
+FROM nginx:alpine
+COPY --from=build /app/dist /usr/share/nginx/html

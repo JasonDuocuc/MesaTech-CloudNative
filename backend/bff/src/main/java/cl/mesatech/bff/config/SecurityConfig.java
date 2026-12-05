@@ -41,12 +41,9 @@ public class SecurityConfig {
         return http.build();
     }
 
-    /**
-     * Conserva SCOPE_... (claim scp) y agrega ROLE_... (claim roles), con o sin
-     * prefijo ROLE_.
-     */
+    
     private Converter<Jwt, AbstractAuthenticationToken> jwtConverter() {
-        JwtGrantedAuthoritiesConverter scopes = new JwtGrantedAuthoritiesConverter(); // scp -> SCOPE_
+        JwtGrantedAuthoritiesConverter scopes = new JwtGrantedAuthoritiesConverter();
         return jwt -> {
             Collection<GrantedAuthority> authorities = new ArrayList<>(scopes.convert(jwt));
             List<String> roles = jwt.getClaimAsStringList("roles");
@@ -63,7 +60,7 @@ public class SecurityConfig {
         };
     }
 
-    /** Valida firma (JWKS), issuer, expiracion y audience. */
+    
     @Bean
     JwtDecoder jwtDecoder(
             @Value("${spring.security.oauth2.resourceserver.jwt.issuer-uri}") String issuer,

@@ -1,0 +1,305 @@
+﻿=== F4 FRONTEND, NGINX Y HTTPS (2026-12-02T00:22:18.2780555-03:00) ===
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 343B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/nginx:alpine
+#2 ...
+
+#3 [internal] load metadata for docker.io/library/node:22-bookworm-slim
+#3 DONE 0.4s
+
+#2 [internal] load metadata for docker.io/library/nginx:alpine
+#2 DONE 0.4s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 101B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 DONE 0.0s
+
+#6 [build 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
+#6 resolve docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb 0.1s done
+#6 DONE 0.1s
+
+#7 [stage-1 1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#7 resolve docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#7 resolve docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae 0.1s done
+#7 ...
+
+#5 [internal] load build context
+#5 transferring context: 157.67kB 0.0s done
+#5 DONE 0.1s
+
+#6 [build 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
+#6 DONE 0.3s
+
+#6 [build 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
+#6 sha256:6ab344e3c84533fcae757b7e9524cd91782fb54b556b1c646fbed525c778fb21 445B / 445B 0.0s done
+#6 sha256:a91b0b7a87666b52e2c664aeb242d0c929b898fe8c4bc5ee8493095c175dd00a 3.31kB / 3.31kB 0.1s done
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 2.10MB / 49.90MB 0.2s
+#6 sha256:f1ba352bd2d94c2e4431afde1b4b13e4769ae9d655d8008a076f5098a62a08e1 1.71MB / 1.71MB 0.2s done
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 0.2s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 11.53MB / 49.90MB 0.5s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 5.24MB / 28.25MB 0.3s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 8.39MB / 28.25MB 0.5s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 15.73MB / 49.90MB 0.6s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 0.6s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 18.87MB / 49.90MB 0.8s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 0.8s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 23.07MB / 49.90MB 0.9s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 27.26MB / 49.90MB 1.1s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 20.97MB / 28.25MB 0.9s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 31.46MB / 49.90MB 1.2s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 24.12MB / 28.25MB 1.1s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 35.65MB / 49.90MB 1.4s
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 1.3s done
+#6 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 47.19MB / 49.90MB 1.7s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 49.90MB / 49.90MB 1.8s
+#6 sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 49.90MB / 49.90MB 1.8s done
+#6 ...
+
+#7 [stage-1 1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#7 sha256:e9820988621b9d4f3f959b73badb1d607f93da221e42eb4a5d30c5301f70bc60 1.21kB / 1.21kB 0.1s done
+#7 sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 20.54MB / 20.54MB 0.9s done
+#7 sha256:3623869d224d7166e17864edf35efe7a597df1f3a04e68d17c745b903c00bcda 1.40kB / 1.40kB 0.1s done
+#7 sha256:85b05bfd25bc068837a4ecb73f940ce6252369eea7cd8c3660d4d5354db76a86 404B / 404B 0.1s done
+#7 sha256:fbbe454312b97bc348f30147303ed234da7a58f6ccda9c7d390e2bbdc8ff85ea 629B / 629B 0.1s done
+#7 sha256:96001c9779a126dfde151a983697b92e22f24f24d05f8afbadcda643a98c55da 964B / 964B 0.1s done
+#7 sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 4.42MB / 4.42MB 0.3s done
+#7 sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 3.85MB / 3.85MB 0.2s done
+#7 extracting sha256:881fc932939efef04ca120ad44bbd2c0917851eb247aa4995428afb1e80ede17 0.5s done
+#7 DONE 2.3s
+
+#7 [stage-1 1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#7 extracting sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe
+#7 extracting sha256:272cbe758287982b2c7b62a27569df2d74716fdea812b4b3573dab2658c8ddbe 0.5s done
+#7 DONE 2.8s
+
+#6 [build 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
+#6 ...
+
+#7 [stage-1 1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#7 extracting sha256:fbbe454312b97bc348f30147303ed234da7a58f6ccda9c7d390e2bbdc8ff85ea 0.0s done
+#7 extracting sha256:96001c9779a126dfde151a983697b92e22f24f24d05f8afbadcda643a98c55da 0.0s done
+#7 extracting sha256:85b05bfd25bc068837a4ecb73f940ce6252369eea7cd8c3660d4d5354db76a86 0.0s done
+#7 extracting sha256:e9820988621b9d4f3f959b73badb1d607f93da221e42eb4a5d30c5301f70bc60 0.0s done
+#7 extracting sha256:3623869d224d7166e17864edf35efe7a597df1f3a04e68d17c745b903c00bcda 0.0s done
+#7 DONE 3.0s
+
+#7 [stage-1 1/2] FROM docker.io/library/nginx:alpine@sha256:7fc0fb4af7bf006aeb31aea88069976060f8f0a0a86b667126742cc17f4e31ae
+#7 extracting sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e
+#7 extracting sha256:e5f8fe67c1e12b44e2c94d2a3d28ab9dc50d18231a774cb5809f9a00f1f13c7e 1.8s done
+#7 DONE 4.7s
+
+#6 [build 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
+#6 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 3.3s done
+#6 DONE 5.0s
+
+#6 [build 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
+#6 extracting sha256:a91b0b7a87666b52e2c664aeb242d0c929b898fe8c4bc5ee8493095c175dd00a 0.0s done
+#6 extracting sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79
+#6 extracting sha256:39c6e77e2b8aaac8c41e361d47146661fa582ed40100519f225c9ad04fe27c79 2.6s done
+#6 extracting sha256:f1ba352bd2d94c2e4431afde1b4b13e4769ae9d655d8008a076f5098a62a08e1
+#6 extracting sha256:f1ba352bd2d94c2e4431afde1b4b13e4769ae9d655d8008a076f5098a62a08e1 0.1s done
+#6 DONE 7.7s
+
+#6 [build 1/6] FROM docker.io/library/node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
+#6 extracting sha256:6ab344e3c84533fcae757b7e9524cd91782fb54b556b1c646fbed525c778fb21 0.0s done
+#6 DONE 7.8s
+
+#8 [build 2/6] WORKDIR /app
+#8 DONE 0.9s
+
+#9 [build 3/6] COPY package*.json ./
+#9 DONE 0.1s
+
+#10 [build 4/6] RUN npm ci
+#10 6.715 
+#10 6.715 added 33 packages, and audited 34 packages in 6s
+#10 6.715 
+#10 6.715 10 packages are looking for funding
+#10 6.715   run `npm fund` for details
+#10 6.731 
+#10 6.731 2 high severity vulnerabilities
+#10 6.731 
+#10 6.731 To address all issues, run:
+#10 6.731   npm audit fix
+#10 6.731 
+#10 6.731 Run `npm audit` for details.
+#10 6.733 npm notice
+#10 6.733 npm notice New major version of npm available! 10.9.9 -> 12.2.3
+#10 6.733 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#10 6.733 npm notice To update run: npm install -g npm@12.2.3
+#10 6.733 npm notice
+#10 DONE 7.1s
+
+#11 [build 5/6] COPY . .
+#11 DONE 0.1s
+
+#12 [build 6/6] RUN npm run build
+#12 0.548 
+#12 0.548 > frontend@0.0.0 build
+#12 0.548 > tsc -b && vite build
+#12 0.548 
+#12 9.273 vite v8.3.0 building client environment for production...
+#12 9.294 transforming...
+#12 9.635 ✓ 193 modules transformed.
+#12 9.804 rendering chunks...
+#12 9.956 computing gzip size...
+#12 9.969 dist/index.html                   0.47 kB │ gzip:   0.30 kB
+#12 9.969 dist/assets/index-DpzdJbaf.css    5.63 kB │ gzip:   1.90 kB
+#12 9.969 dist/assets/index-CbP2TSm7.js   493.46 kB │ gzip: 137.57 kB
+#12 9.969 
+#12 9.971 ✓ built in 695ms
+#12 DONE 10.0s
+
+#13 [stage-1 2/2] COPY --from=build /app/dist /usr/share/nginx/html
+#13 DONE 0.0s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.2s done
+#14 exporting manifest sha256:37a5ad1cea39a6a8c6603cfa753d44642a7ab3541d2b059bffc0bca1e47589d7 0.0s done
+#14 exporting config sha256:a8ccf150238f15df5ae3430ae4233b333a9832e10c50538e1456c11179b9e776 0.0s done
+#14 exporting attestation manifest sha256:86c44ba0643de78b2abd5d6b87856ff5cd64474c8148f2c84f53bb3f4d7166e8 0.0s done
+#14 exporting manifest list sha256:cd4539162caa5ef8e08bb7f7401e5d5b7c8254dde3b7696dc48c7aca676acab7 0.0s done
+#14 naming to docker.io/library/mesatech-frontend:ep3 done
+#14 unpacking to docker.io/library/mesatech-frontend:ep3 0.0s done
+#14 DONE 0.3s
+39b25f41b5e61b392cd9d5c37d08cd5caf57431cbda9a2c27e279dba7972f02b
+mesatech-frontend-build
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+--- INSTALL CERTBOT ---
+debconf: unable to initialize frontend: Dialog
+debconf: (Dialog frontend will not work on a dumb terminal, an emacs shell buffer, or without a controlling terminal.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+dpkg-preconfigure: unable to re-open stdin: 
+Selecting previously unselected package python3-josepy.
+(Reading database ... 
+(Reading database ... 5%
+(Reading database ... 10%
+(Reading database ... 15%
+(Reading database ... 20%
+(Reading database ... 25%
+(Reading database ... 30%
+(Reading database ... 35%
+(Reading database ... 40%
+(Reading database ... 45%
+(Reading database ... 50%
+(Reading database ... 55%
+(Reading database ... 60%
+(Reading database ... 65%
+(Reading database ... 70%
+(Reading database ... 75%
+(Reading database ... 80%
+(Reading database ... 85%
+(Reading database ... 90%
+(Reading database ... 95%
+(Reading database ... 100%
+(Reading database ... 79813 files and directories currently installed.)
+Preparing to unpack .../0-python3-josepy_1.14.0-1_all.deb ...
+Unpacking python3-josepy (1.14.0-1) ...
+Selecting previously unselected package python3-rfc3339.
+Preparing to unpack .../1-python3-rfc3339_1.1-4_all.deb ...
+Unpacking python3-rfc3339 (1.1-4) ...
+Selecting previously unselected package python3-acme.
+Preparing to unpack .../2-python3-acme_2.9.0-1_all.deb ...
+Unpacking python3-acme (2.9.0-1) ...
+Selecting previously unselected package python3-configargparse.
+Preparing to unpack .../3-python3-configargparse_1.7-1_all.deb ...
+Unpacking python3-configargparse (1.7-1) ...
+Selecting previously unselected package python3-parsedatetime.
+Preparing to unpack .../4-python3-parsedatetime_2.6-3_all.deb ...
+Unpacking python3-parsedatetime (2.6-3) ...
+Selecting previously unselected package python3-certbot.
+Preparing to unpack .../5-python3-certbot_2.9.0-1_all.deb ...
+Unpacking python3-certbot (2.9.0-1) ...
+Selecting previously unselected package certbot.
+Preparing to unpack .../6-certbot_2.9.0-1_all.deb ...
+Unpacking certbot (2.9.0-1) ...
+Selecting previously unselected package python3-certbot-nginx.
+Preparing to unpack .../7-python3-certbot-nginx_2.9.0-1_all.deb ...
+Unpacking python3-certbot-nginx (2.9.0-1) ...
+Selecting previously unselected package python3-icu.
+Preparing to unpack .../8-python3-icu_2.12-1build2_amd64.deb ...
+Unpacking python3-icu (2.12-1build2) ...
+Setting up python3-configargparse (1.7-1) ...
+Setting up python3-parsedatetime (2.6-3) ...
+Setting up python3-icu (2.12-1build2) ...
+Setting up python3-josepy (1.14.0-1) ...
+Setting up python3-rfc3339 (1.1-4) ...
+Setting up python3-acme (2.9.0-1) ...
+Setting up python3-certbot (2.9.0-1) ...
+Setting up certbot (2.9.0-1) ...
+Created symlink /etc/systemd/system/timers.target.wants/certbot.timer → /usr/lib/systemd/system/certbot.timer.
+
+Setting up python3-certbot-nginx (2.9.0-1) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (Dialog frontend will not work on a dumb terminal, an emacs shell buffer, or without a controlling terminal.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+--- RUN CERTBOT ---
+Saving debug log to /var/log/letsencrypt/letsencrypt.log
+Account registered.
+Requesting a certificate for 184.193.105.51.nip.io
+
+Successfully received certificate.
+Certificate is saved at: /etc/letsencrypt/live/184.193.105.51.nip.io/fullchain.pem
+Key is saved at:         /etc/letsencrypt/live/184.193.105.51.nip.io/privkey.pem
+This certificate expires on 2027-03-02.
+These files will be updated when the certificate renews.
+Certbot has set up a scheduled task to automatically renew this certificate in the background.
+
+Deploying certificate
+Successfully deployed certificate for 184.193.105.51.nip.io to /etc/nginx/sites-enabled/mesatech
+Congratulations! You have successfully enabled HTTPS on https://184.193.105.51.nip.io
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+If you like Certbot, please consider supporting our work by:
+ * Donating to ISRG / Let's Encrypt:   https://letsencrypt.org/donate
+ * Donating to EFF:                    https://eff.org/donate-le
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+total 40
+drwxr-xr-x 3 root root 4096 Dec  2 03:22 .
+drwxr-xr-x 4 root root 4096 Dec  2 03:22 ..
+-rw-r--r-- 1 root root  497 Nov 19 19:39 50x.html
+drwxr-xr-x 2 root root 4096 Dec  2 03:22 assets
+-rw-rw-r-- 1 root root 9522 Dec  2 03:22 favicon.svg
+-rw-rw-r-- 1 root root 5055 Dec  2 03:22 icons.svg
+-rw-r--r-- 1 root root  477 Dec  2 03:22 index.html
+
+https://184.193.105.51.nip.io/ -> HTTP 200 (len=477)
+https://184.193.105.51.nip.io/v1/catalogo -> HTTP 401
+https://184.193.105.51.nip.io/internal/catalogo -> HTTP 404
+
+--- REBUILD FRONTEND SIN CRLF (2026-12-02T01:28:09.2580791-03:00) ---
+NEW_JS=https://184.193.105.51.nip.io/assets/index-CbP2TSm7.js
+HAS_ESCAPED_CR=True
+
+--- REBUILD FRONTEND SIN CRLF (2026-12-02T01:28:40.6599146-03:00) ---
+NEW_JS=https://184.193.105.51.nip.io/assets/index-D4xDEqjD.js
+HAS_ESCAPED_CR=False

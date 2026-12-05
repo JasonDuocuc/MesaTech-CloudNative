@@ -1,0 +1,21 @@
+﻿=== VERIFICACION VALIDACION DTO (CP07-CP09) ===
+
+--- LOGS SOLICITUDES ---
+2026-12-02 03:24:22.391 WARN  mesatech.operacion - utc=2026-12-02T03:24:22.391584966Z nivel=WARN servicio=solicitudes-service grupo=mesatech-creadas-ep3 topico=mesatech.solicitudes.creadas particion=1 offset=0 key=900001 eventId=b57b35f0-5db0-4a6b-b0e2-381b77c75297 resultado=RECHAZADO detalle=prioridadNombre:NotBlank
+2026-12-02 03:24:22.573 INFO  mesatech.operacion - utc=2026-12-02T03:24:22.573009088Z nivel=INFO servicio=solicitudes-service grupo=mesatech-creadas-ep3 topico=mesatech.solicitudes.creadas particion=1 offset=1 key=900001 eventId=1b0eb1a9-1ce4-4342-b09d-be517fa0afb0 resultado=GUARDADO detalle=ATENCION_PREFERENTE
+2026-12-02 03:24:25.290 WARN  mesatech.operacion - utc=2026-12-02T03:24:25.290172882Z nivel=WARN servicio=solicitudes-service grupo=mesatech-estados-ep3 topico=mesatech.solicitudes.estados particion=1 offset=0 key=900001 eventId=033e3070-ee74-4438-8d6e-fdf7225e8737 resultado=RECHAZADO detalle=estadoNuevo:Pattern
+2026-12-02 03:24:25.318 INFO  mesatech.operacion - utc=2026-12-02T03:24:25.318331771Z nivel=INFO servicio=solicitudes-service grupo=mesatech-estados-ep3 topico=mesatech.solicitudes.estados particion=1 offset=1 key=900001 eventId=2c920b66-c3fa-451f-b186-f0c03966330c resultado=GUARDADO detalle=SALE_DE_ATENCION
+
+--- LOGS CATALOGO ---
+2026-12-02 03:24:28.417 WARN  mesatech.operacion - utc=2026-12-02T03:24:28.417144991Z nivel=WARN servicio=catalogo-service grupo=mesatech-prioridades-ep3 topico=mesatech.catalogo.prioridades particion=1 offset=0 key=900001 eventId=27069ae1-905f-440f-952d-2a48f3936de7 resultado=RECHAZADO detalle=nombreNuevo:NotBlank
+2026-12-02 03:24:28.570 INFO  mesatech.operacion - utc=2026-12-02T03:24:28.570921668Z nivel=INFO servicio=catalogo-service grupo=mesatech-prioridades-ep3 topico=mesatech.catalogo.prioridades particion=1 offset=1 key=900001 eventId=43904784-a3be-45f7-a291-ee140e1f2474 resultado=GUARDADO detalle=REQUIERE_REVISION
+
+--- RDS SOLICITUDES (kafka_resultados) ---
+event_id	entidad_id	topico	grupo	particion	kafka_offset	clave	decision	valor_anterior	valor_nuevo	fecha_evento	fecha_procesado
+1b0eb1a9-1ce4-4342-b09d-be517fa0afb0	900001	mesatech.solicitudes.creadas	mesatech-creadas-ep3	1	1	900001	ATENCION_PREFERENTE	NULL	Alta	2026-12-02 03:24:19.554159	2026-12-02 03:24:22.485401
+2c920b66-c3fa-451f-b186-f0c03966330c	900001	mesatech.solicitudes.estados	mesatech-estados-ep3	1	1	900001	SALE_DE_ATENCION	EN_PROCESO	RESUELTA	2026-12-02 03:24:22.580562	2026-12-02 03:24:25.305189
+
+--- RDS CATALOGO (kafka_resultados) ---
+event_id	entidad_id	topico	grupo	particion	kafka_offset	clave	decision	valor_anterior	valor_nuevo	fecha_evento	fecha_procesado
+43904784-a3be-45f7-a291-ee140e1f2474	900001	mesatech.catalogo.prioridades	mesatech-prioridades-ep3	1	1	900001	REQUIERE_REVISION	Alta	Urgente	2026-12-02 03:24:25.682128	2026-12-02 03:24:28.487711
+

@@ -27,7 +27,7 @@ public class CatalogoController {
         this.catalogo = catalogo;
     }
 
-    @GetMapping   // cualquier usuario autenticado con el scope
+    @GetMapping
     public Object listar() {
         return catalogo.catalogo();
     }

@@ -1,0 +1,7 @@
+{
+  "eventId": "00000000-0000-4000-8000-000000000011",
+  "tipoEvento": "SOLICITUD_CREADA",
+  "fechaEvento": "2026-11-28T12:00:00Z",
+  "solicitudId": 900001,
+  "prioridadNombre": "Alta"
+}

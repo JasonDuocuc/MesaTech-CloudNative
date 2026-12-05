@@ -1,6 +1,9 @@
 package cl.mesatech.catalogo_service.service;
 
 import java.util.List;
+import java.time.Instant;
+import java.util.UUID;
+import cl.mesatech.catalogo_service.kafka.*;
 
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -30,17 +33,19 @@ public class CatalogoService {
     private final PrioridadRepository prioridadRepository;
     private final OutboxEventoRepository outboxEventoRepository;
     private final JsonMapper jsonMapper;
+    private final KafkaOutbox kafkaOutbox;
 
     public CatalogoService(
             CategoriaRepository categoriaRepository,
             PrioridadRepository prioridadRepository,
             OutboxEventoRepository outboxEventoRepository,
-            JsonMapper jsonMapper) {
+            JsonMapper jsonMapper, KafkaOutbox kafkaOutbox) {
 
         this.categoriaRepository = categoriaRepository;
         this.prioridadRepository = prioridadRepository;
         this.outboxEventoRepository = outboxEventoRepository;
         this.jsonMapper = jsonMapper;
+        this.kafkaOutbox = kafkaOutbox;
     }
 
     @Transactional(readOnly = true)
@@ -114,17 +119,22 @@ public class CatalogoService {
     }
 
     public PrioridadResponse actualizarPrioridad(Long id, CatalogoItemRequest request) {
-        Prioridad prioridad = buscarPrioridad(id);
+        Prioridad prioridad = prioridadRepository.buscarParaActualizar(id).orElseThrow(() -> new RecursoNoEncontradoException("Prioridad no encontrada: " + id));
 
         validarPrioridadDuplicada(request.nombre(), id);
 
-        prioridad.setNombre(request.nombre().trim());
-
-        return toPrioridadResponse(prioridadRepository.save(prioridad));
+        String anterior = prioridad.getNombre();
+        String nuevo = request.nombre();
+        prioridad.setNombre(nuevo);
+        Prioridad guardada = prioridadRepository.save(prioridad);
+        if (!anterior.equals(nuevo)) {
+            kafkaOutbox.registrar(Topicos.PRIORIDADES, new PrioridadModificada(UUID.randomUUID().toString(), "PRIORIDAD_MODIFICADA", Instant.now(), id, anterior, nuevo));
+        }
+        return toPrioridadResponse(guardada);
     }
 
     public void eliminarPrioridad(Long id) {
-        Prioridad prioridad = buscarPrioridad(id);
+        Prioridad prioridad = prioridadRepository.buscarParaActualizar(id).orElseThrow(() -> new RecursoNoEncontradoException("Prioridad no encontrada: " + id));
         prioridadRepository.delete(prioridad);
     }
 

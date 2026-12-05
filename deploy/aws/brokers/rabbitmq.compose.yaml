@@ -1,0 +1,17 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4.1.8-management
+    container_name: mesatech-rabbitmq
+    hostname: mesatech-rabbitmq
+    restart: unless-stopped
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: mesatech
+      RABBITMQ_DEFAULT_PASS: ${RABBITMQ_PASSWORD:?Definir RABBITMQ_PASSWORD}
+      RABBITMQ_DEFAULT_VHOST: mesatech
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+volumes:
+  rabbitmq_data:
